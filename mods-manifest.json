@@ -1,0 +1,22 @@
+{
+  "mcVersion": "1.21.11",
+  "fabricLoader": "0.18.4",
+  "cleanExtraMods": true,
+  "mods": [
+    {
+      "id": "core_api",
+      "required": true,
+      "name": "fabric-api-0.141.1+1.21.11.jar",
+      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/fabric-api-0.141.1%2B1.21.11.jar",
+      "sha256": "6a577f83bd8b33c9404127d16531acc9c4195f47de0395957c9d4cd09d7b98c6"
+    },
+    {
+      "id": "bian_menu",
+      "required": true,
+      "name": "bian-fabric-menu-mod-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/bian-fabric-menu-mod-1.0.0.jar",
+      "sha256": "0f67f07ca0ecf4065843a6f5243bbfae08779bd8519819c01739dfa84f0be327"
+    }
+  ],
+  "resourcePacks": []
+}
