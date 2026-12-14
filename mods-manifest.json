@@ -23,11 +23,11 @@
       "category": "required",
       "catLabel": "必要",
       "displayName": "彼岸世界專屬選單 MOD",
-      "version": "v1.0.14",
-      "desc": "伺服器核心專屬介面，全面精緻化雕金星夜主選單、標題頁、專屬連線頁與鍛造工坊整合選單（含高挑戰 60FPS 動態打鐵 QTE、全方位互動音效、星辰法陣動畫、自訂材質、金幣與活力圖示、可製作紅點提示、批次製作與完整彩色 Lore）。",
+      "version": "v1.0.15",
+      "desc": "伺服器核心專屬介面，全面精緻化雕金星夜主選單（含待領獎勵禮盒徽章）、標題頁、連線頁、鍛造工坊（含下方專屬成功機率框框與明細提示、60FPS 打鐵 QTE、可製作紅點提示）、屬性收藏品圖鑑、釣魚系統與異次元倉庫總覽。",
       "name": "bian-fabric-menu-mod-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/bian-fabric-menu-mod-1.0.0.jar",
-      "sha256": "4b7ee21a4919c4b3a3b858cc7731d27be8a8a376b103b877e801c6300559c7c6"
+      "sha256": "bb3d4958fdf4bd5b48a96bcc4149710ed209b903e324322bfa9822a7e8442b9d"
     },
     {
       "id": "foliadungeon_client",
