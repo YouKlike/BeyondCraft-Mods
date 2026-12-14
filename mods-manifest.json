@@ -27,7 +27,7 @@
       "desc": "伺服器核心專屬介面，提供高解析主選單、即時詳情預覽與專屬鎖定連線。",
       "name": "bian-fabric-menu-mod-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/bian-fabric-menu-mod-1.0.0.jar",
-      "sha256": "cd203bafe26e5ade4de447c1e7e8927ee2af7adf9e2ecda99fdffd51050b766b"
+      "sha256": "e9d91afe5eff35d89f6df459af9012c416ab9465699a6fd4b10b6749137b49c5"
     },
     {
       "id": "foliadungeon_client",
