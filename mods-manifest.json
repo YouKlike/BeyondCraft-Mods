@@ -1,4 +1,6 @@
 {
+  "launcherVersion": "v1.8.0",
+  "launcherDownloadUrl": "https://github.com/YouKlike/BeyondCraft-Launcher/releases/latest",
   "mcVersion": "1.21.11",
   "fabricLoader": "0.18.4",
   "cleanExtraMods": true,
@@ -6,6 +8,11 @@
     {
       "id": "core_api",
       "required": true,
+      "category": "required",
+      "catLabel": "必要",
+      "displayName": "核心介面支援庫 (Fabric API)",
+      "version": "v0.141.1+1.21.11",
+      "desc": "模組通訊與介面渲染必備基礎函式庫。",
       "name": "fabric-api-0.141.1+1.21.11.jar",
       "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/fabric-api-0.141.1%2B1.21.11.jar",
       "sha256": "6a577f83bd8b33c9404127d16531acc9c4195f47de0395957c9d4cd09d7b98c6"
@@ -13,10 +20,21 @@
     {
       "id": "bian_menu",
       "required": true,
+      "category": "required",
+      "catLabel": "必要",
+      "displayName": "彼岸世界專屬選單 MOD",
+      "version": "v1.0.0",
+      "desc": "伺服器核心專屬介面，提供高解析主選單、即時詳情預覽與專屬鎖定連線。",
       "name": "bian-fabric-menu-mod-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/bian-fabric-menu-mod-1.0.0.jar",
       "sha256": "0f67f07ca0ecf4065843a6f5243bbfae08779bd8519819c01739dfa84f0be327"
     }
   ],
-  "resourcePacks": []
+  "resourcePacks": [
+    {
+      "name": "BeyondCraft-Nexo.zip",
+      "url": "http://beyond.mcsky.tw:8782/7cc1ae17f80c9a5d28ea4f109be7a646c5cb180b.zip",
+      "sha1": "7cc1ae17f80c9a5d28ea4f109be7a646c5cb180b"
+    }
+  ]
 }
