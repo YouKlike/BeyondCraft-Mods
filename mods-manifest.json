@@ -28,6 +28,18 @@
       "name": "bian-fabric-menu-mod-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/bian-fabric-menu-mod-1.0.0.jar",
       "sha256": "0f67f07ca0ecf4065843a6f5243bbfae08779bd8519819c01739dfa84f0be327"
+    },
+    {
+      "id": "foliadungeon_client",
+      "required": true,
+      "category": "required",
+      "catLabel": "必要",
+      "displayName": "FoliaDungeon 副本協議模組",
+      "version": "v1.0.0",
+      "desc": "支援 foliadungeon: 頻道封包協議、自動握手與副本系統狀態同步。",
+      "name": "foliadungeon-client-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/foliadungeon-client-1.0.0.jar",
+      "sha256": "ac7c924adfd650307da4b822f4448a80e06945ea2a7991530de1252555d4866b"
     }
   ],
   "resourcePacks": [
