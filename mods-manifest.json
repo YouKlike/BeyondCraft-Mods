@@ -35,11 +35,11 @@
       "category": "required",
       "catLabel": "必要",
       "displayName": "FoliaDungeon 九界介面模組",
-      "version": "v1.1.2",
+      "version": "v1.1.3",
       "desc": "九界 RPG 介面（血魔框、技能欄、隊伍、任務）、Boss 血條、攻擊預警、九界氛圍、特效與模型、擲骰／傳送／副本大廳畫面。",
-      "name": "foliadungeon-client-1.1.2.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/foliadungeon-client-1.1.2.jar",
-      "sha256": "51133202ee81f6af49b9c65a55163a29fff44622b2ff59f91568ee053d31c0b4"
+      "name": "foliadungeon-client-1.1.3.jar",
+      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/foliadungeon-client-1.1.3.jar",
+      "sha256": "687fb44981012de57992c65022cacf3f4a47a4df0dd41a4e95cb7937f63fefe4"
     },
     {
       "id": "ninerealms_client",
