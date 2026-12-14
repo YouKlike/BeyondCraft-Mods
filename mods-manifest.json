@@ -47,11 +47,11 @@
       "category": "required",
       "catLabel": "必要",
       "displayName": "九界打擊感模組",
-      "version": "v1.0.0",
-      "desc": "九界職業技能的客戶端打擊效果：震屏、鏡頭衝擊、命中標記、閃光與客戶端傷害數字。",
-      "name": "ninerealms-client-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-client-1.0.0.jar",
-      "sha256": "76f2bb8bfc62785a9aa051fe176a5de537d670dec141e2c6a66868f569644383"
+      "version": "v1.1.0",
+      "desc": "九界職業的客戶端：技能快捷鍵、範圍指示、蓄力與引導、衝刺預測、施法動作、世界特效、打擊停格與傷害數字。",
+      "name": "ninerealms-client-1.1.0.jar",
+      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-client-1.1.0.jar",
+      "sha256": "1210146ff6eb4b9ef09b2d42254036605a77d32f71f58529d61d0a578e277dd9"
     }
   ],
   "resourcePacks": [
