@@ -47,11 +47,11 @@
       "category": "required",
       "catLabel": "必要",
       "displayName": "九界打擊感模組",
-      "version": "v1.2.0",
+      "version": "v1.2.1",
       "desc": "九界職業的客戶端：技能快捷鍵、範圍指示、蓄力與引導、衝刺預測、施法動作、世界特效、打擊停格與傷害數字。",
-      "name": "ninerealms-client-1.2.0.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-client-1.2.0.jar",
-      "sha256": "94bad572ceaa672ff438f5ca3944af7a2e4628253957ba32cdc929a2986a5780"
+      "name": "ninerealms-client-1.2.1.jar",
+      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-client-1.2.1.jar",
+      "sha256": "0f7a0ae521df0a8e118e37e58132178a056aef857df3507dc148768c7b666eea"
     }
   ],
   "resourcePacks": [
