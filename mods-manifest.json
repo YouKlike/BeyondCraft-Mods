@@ -23,11 +23,11 @@
       "category": "required",
       "catLabel": "必要",
       "displayName": "彼岸世界專屬選單 MOD",
-      "version": "v1.0.0",
-      "desc": "伺服器核心專屬介面，提供高解析主選單、即時詳情預覽與專屬鎖定連線。",
+      "version": "v1.0.1",
+      "desc": "伺服器核心專屬介面，提供高解析主選單、鍛造工坊選單、即時詳情預覽與專屬鎖定連線。",
       "name": "bian-fabric-menu-mod-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/9120483/mods/bian-fabric-menu-mod-1.0.0.jar",
-      "sha256": "afa05c0c7f99e8db3c5b315538069bd90182f5abaa5917a7bd0617e10e0aa1eb"
+      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/bian-fabric-menu-mod-1.0.0.jar",
+      "sha256": "6fe7a2283b83a47707de1e04c4474f10ada485c0b99ac2643578d3c0dc71406e"
     },
     {
       "id": "foliadungeon_client",
