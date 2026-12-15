@@ -64,6 +64,18 @@
       "name": "wardrobe-client-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/wardrobe-client-1.0.0.jar",
       "sha256": "471355f2481f702f2bf6dc1c5e6b31a4fdfc72dcad385e4edb0d4840606b602a"
+    },
+    {
+      "id": "crate_client",
+      "required": true,
+      "category": "required",
+      "catLabel": "必要",
+      "displayName": "九界抽獎介面",
+      "version": "v1.0.0",
+      "desc": "抽獎箱的原生畫面：抽獎選單（真物品圖示、原版物品說明、機率、保底）與 CSGO 滑動開箱（單抽、五連抽），開光影也能用；開箱中 Esc 跳過動畫。",
+      "name": "crate-client-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/crate-client-1.0.0.jar",
+      "sha256": "36359953926f9c805809a058600b805afc0dce58514169854d771fe444ece5aa"
     }
   ],
   "resourcePacks": [
