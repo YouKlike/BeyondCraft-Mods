@@ -40,18 +40,6 @@
       "name": "foliadungeon-client-1.1.6.jar",
       "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/foliadungeon-client-1.1.6.jar",
       "sha256": "712b3b5ac10ebb1b8469458887dd0d574754c8931ff84f3f295710bc1c59e36f"
-    },
-    {
-      "id": "ninerealms_client",
-      "required": true,
-      "category": "required",
-      "catLabel": "必要",
-      "displayName": "九界打擊感模組",
-      "version": "v1.2.2",
-      "desc": "九界職業的客戶端：技能快捷鍵、範圍指示、蓄力與引導、衝刺預測、施法動作、世界特效、打擊停格與傷害數字。",
-      "name": "ninerealms-client-1.2.2.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-client-1.2.2.jar",
-      "sha256": "17299101bba2592a0db1314e520705f641da0daa0b103a638ff8e79f2e749386"
     }
   ],
   "resourcePacks": [
