@@ -52,6 +52,18 @@
       "name": "ninerealms-client-1.2.2.jar",
       "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-client-1.2.2.jar",
       "sha256": "17299101bba2592a0db1314e520705f641da0daa0b103a638ff8e79f2e749386"
+    },
+    {
+      "id": "wardrobe_client",
+      "required": true,
+      "category": "required",
+      "catLabel": "必要",
+      "displayName": "時裝衣櫃模組",
+      "version": "v1.0.0",
+      "desc": "Wardrobe 時裝的原生衣櫃畫面：3D 角色按住拖曳旋轉、滾輪縮放、部位與品質分類、試穿、染色、Esc 關閉；O 鍵或 /cosmetic 開啟。",
+      "name": "wardrobe-client-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/wardrobe-client-1.0.0.jar",
+      "sha256": "471355f2481f702f2bf6dc1c5e6b31a4fdfc72dcad385e4edb0d4840606b602a"
     }
   ],
   "resourcePacks": [
