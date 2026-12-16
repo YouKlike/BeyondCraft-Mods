@@ -23,11 +23,11 @@
       "category": "required",
       "catLabel": "必要",
       "displayName": "彼岸世界專屬選單 MOD",
-      "version": "1.0.39",
-      "desc": "伺服器核心專屬介面，整合雕金星夜主選單、彼岸商會全球市場三欄交易介面、工作職業 8 分頁介面、鍛造工坊（60FPS 打鐵 QTE）、屬性收藏品圖鑑、釣魚系統、異次元倉庫，以及升級版羊皮紙飾品背包介面（右上角裝備方案切換、底部快捷食物欄自動進食、一鍵整理主背包與飾品總加成滾輪捲動）。",
+      "version": "1.0.40",
+      "desc": "伺服器核心專屬介面，整合雕金星夜主選單、彼岸商會全球市場三欄交易介面（統一 LoreLineRenderer 品質標籤與智慧分隔線、完整懸停 Tooltip、無重影金鈕與卡片安全內距）、工作職業 8 分頁介面、鍛造工坊（60FPS 打鐵 QTE）、屬性收藏品圖鑑、釣魚系統、異次元倉庫與 E 鍵整合 RpgSlots 飾品面板。",
       "name": "bian-fabric-menu-mod-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/bian-fabric-menu-mod-1.0.0.jar",
-      "sha256": "30acfa27b878a35b30544fa6cd190045644f087df9ebd575d49e7a42bfa3d65c"
+      "sha256": "3e970b933fb4d332bc6fd111fce4a6c1039e926ad9b700f9e3e1ff5ae7afdf31"
     },
     {
       "id": "foliadungeon_client",
@@ -76,6 +76,18 @@
       "name": "crate-client-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/crate-client-1.0.0.jar",
       "sha256": "36359953926f9c805809a058600b805afc0dce58514169854d771fe444ece5aa"
+    },
+    {
+      "id": "folia_damage_indicator",
+      "required": true,
+      "category": "required",
+      "catLabel": "必要",
+      "displayName": "傷害字體與圖示模組",
+      "version": "v1.1.0",
+      "desc": "與伺服器 FoliaDamageIndicator 連動的客戶端傷害數字渲染器：60+ FPS 物理拋物線、暴擊放大與微震動、平滑淡出與 16x16 屬性圖示（物理、暴擊、魔法、火焰、中毒、弓箭、墜落、紅色治療）。",
+      "name": "folia-damage-indicator-fabric-1.1.0.jar",
+      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/folia-damage-indicator-fabric-1.1.0.jar",
+      "sha256": "f05b074c804db4e4cb3ba1c1537e77819c02021dc6e129bbe7e15a4112c246c9"
     }
   ],
   "resourcePacks": [
