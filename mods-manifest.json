@@ -76,6 +76,18 @@
       "name": "crate-client-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/crate-client-1.0.0.jar",
       "sha256": "36359953926f9c805809a058600b805afc0dce58514169854d771fe444ece5aa"
+    },
+    {
+      "id": "folia_damage_indicator",
+      "required": true,
+      "category": "required",
+      "catLabel": "必要",
+      "displayName": "傷害字體與圖示模組",
+      "version": "v1.1.0",
+      "desc": "與伺服器 FoliaDamageIndicator 連動的客戶端傷害數字渲染器：60+ FPS 物理拋物線、暴擊放大與微震動、平滑淡出與 16x16 屬性圖示（物理、暴擊、魔法、火焰、中毒、弓箭、墜落、紅色治療）。",
+      "name": "folia-damage-indicator-fabric-1.1.0.jar",
+      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/folia-damage-indicator-fabric-1.1.0.jar",
+      "sha256": "f05b074c804db4e4cb3ba1c1537e77819c02021dc6e129bbe7e15a4112c246c9"
     }
   ],
   "resourcePacks": [
