@@ -23,11 +23,11 @@
       "category": "required",
       "catLabel": "必要",
       "displayName": "彼岸世界專屬選單 MOD",
-      "version": "1.0.49",
-      "desc": "伺服器核心專屬介面，整合雕金星夜主選單、彼岸商會全球市場三欄交易介面、工作職業 8 分頁介面、鍛造工坊（60FPS 打鐵 QTE）、屬性收藏品圖鑑、釣魚系統、異次元倉庫，以及全新一體式雙欄羊皮紙飾品背包介面（按 E 秒開無閃爍、頂部裝備方案與快捷導覽列、角色周圍整合盔甲/飾品/主副手/自動食物欄、雙欄可捲動玩家總數值、右側冒險背包與一鍵整理/工作台/修理）。",
+      "version": "1.0.50",
+      "desc": "伺服器核心專屬介面，整合雕金星夜主選單、彼岸商會全球市場三欄交易介面、工作職業 8 分頁介面、鍛造工坊（60FPS 打鐵 QTE）、屬性收藏品圖鑑、釣魚系統、異次元倉庫，以及全新一體式雙欄羊皮紙飾品背包介面（按 E 秒開無閃爍、頂部裝備方案與星鑽錢包、角色周圍整合盔甲/飾品/主副手/自動食物欄、雙欄可捲動玩家總數值、右側冒險背包與一鍵整理/工作台/修理）。",
       "name": "bian-fabric-menu-mod-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/bian-fabric-menu-mod-1.0.0.jar",
-      "sha256": "9d25232b89f423b539f72e8d08a775e89da82df44c918ee4bc042834e9507e56"
+      "sha256": "c884ed42597ada6aa223f4bb4a8b9866c6d9fae2e9691863a6375832ccfe4b1b"
     },
     {
       "id": "foliadungeon_client",
