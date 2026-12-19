@@ -66,6 +66,18 @@
       "sha256": "067179c1749ad0b128590ad8ef7ee210504a00b2b0a917d947f90c299d554c78"
     },
     {
+      "id": "ninerealms_assets_asgard",
+      "required": true,
+      "category": "required",
+      "catLabel": "必要",
+      "displayName": "九界女武神特效素材",
+      "version": "1.0.0",
+      "desc": "九界女武神技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
+      "name": "ninerealms-assets-asgard-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-asgard-1.0.0.jar",
+      "sha256": "0e8232de46f86fd4e2b721f0c8141a9f3b717144acb134cef7037d7cdb77307d"
+    },
+    {
       "id": "wardrobe_client",
       "required": true,
       "category": "required",
