@@ -59,11 +59,11 @@
       "category": "required",
       "catLabel": "必要",
       "displayName": "九界巨靈特效素材",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "desc": "九界巨靈技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-      "name": "ninerealms-assets-jotunheim-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-jotunheim-1.0.0.jar",
-      "sha256": "067179c1749ad0b128590ad8ef7ee210504a00b2b0a917d947f90c299d554c78"
+      "name": "ninerealms-assets-jotunheim-1.0.1.jar",
+      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-jotunheim-1.0.1.jar",
+      "sha256": "b60f6eeeb1d5a7a350c54e1476e8cbe4120cd2c9aa94bec7e098c2653f3dde33"
     },
     {
       "id": "ninerealms_assets_asgard",
@@ -71,11 +71,11 @@
       "category": "required",
       "catLabel": "必要",
       "displayName": "九界女武神特效素材",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "desc": "九界女武神技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-      "name": "ninerealms-assets-asgard-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-asgard-1.0.0.jar",
-      "sha256": "0e8232de46f86fd4e2b721f0c8141a9f3b717144acb134cef7037d7cdb77307d"
+      "name": "ninerealms-assets-asgard-1.0.1.jar",
+      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-asgard-1.0.1.jar",
+      "sha256": "aa043bb0170a4cc668e6ba53e4614610221b1402fba920a9132be880659844fc"
     },
     {
       "id": "wardrobe_client",
