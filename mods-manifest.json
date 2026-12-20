@@ -26,8 +26,8 @@
       "version": "1.1.7",
       "desc": "伺服器核心專屬介面，整合雕金星夜主選單、彼岸商會全球市場三欄交易介面（信箱與原版物品全面中文化）、工作職業 8 分頁介面、鍛造工坊（60FPS 打鐵 QTE）、屬性收藏品圖鑑、釣魚系統、異次元倉庫，以及全新一體式雙欄羊皮紙飾品背包介面（按 E 秒開無閃爍、頂部裝備方案與星鑽錢包、置中放大 3D 角色展示與整齊盔甲/飾品/主副手/自動食物欄、雙欄玩家總數值含玩家傷害與防禦值、按住左 Shift 檢視物品出處與用途、右側冒險背包與一鍵整理/工作台/修理）。 新增商會風格抽獎中心與捲動開箱動畫（需伺服端 BianCratesBridge，輸入 /bclottery）。",
       "name": "bian-fabric-menu-mod-1.1.7.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/aca5ef1ea5400c62982cb674763dbbd485683f7d/mods/bian-fabric-menu-mod-1.1.7.jar",
-      "sha256": "b65ae01d699106befaa9e79fc5be82d7f08061446a62be7f67ec1df1aa337b4a"
+      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/2ec4e46e4ef401e044e2e14cda48473f4af47255/mods/bian-fabric-menu-mod-1.1.7.jar",
+      "sha256": "48f58ae5a3ee0dfa00ee47ea8fc1dcfcfeaf713d9bf605175b0b06a37056b012"
     },
     {
       "id": "foliadungeon_client",
