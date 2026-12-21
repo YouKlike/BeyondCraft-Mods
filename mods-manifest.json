@@ -112,6 +112,18 @@
       "name": "folia-damage-indicator-fabric-1.1.0.jar",
       "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/folia-damage-indicator-fabric-1.1.0.jar",
       "sha256": "f05b074c804db4e4cb3ba1c1537e77819c02021dc6e129bbe7e15a4112c246c9"
+    },
+    {
+      "id": "ninerealms_quests_client",
+      "required": true,
+      "category": "required",
+      "catLabel": "必要",
+      "displayName": "九界任務對話與追蹤介面",
+      "version": "v1.0.0",
+      "desc": "NineRealmsQuests 專屬北歐金邊磨砂深色客戶端：NPC 鏡頭特寫＋3D 實體預覽互動對話框、逐字打字機特效、右側精緻任務追蹤 HUD 與即時方向羅盤。",
+      "name": "ninerealms-quests-client-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-quests-client-1.0.0.jar",
+      "sha256": "2317638bcca82435952b731cde0ddc606b790bd6249c6f79ceba46c0ed6179d8"
     }
   ],
   "resourcePacks": [
