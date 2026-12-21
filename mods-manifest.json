@@ -47,11 +47,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "九界打擊感模組",
-            "version": "1.2.10",
+            "version": "1.2.11",
             "desc": "九界職業的客戶端：技能快捷鍵、範圍指示、蓄力與引導、衝刺預測、施法動作、世界特效、打擊停格與傷害數字。新增第一人稱畫面效果：被擊飛會頭暈、大範圍爆炸會耳鳴、凍結時螢幕結霜（/nrfx 0~100 調整強度，0 關閉）。",
-            "name": "ninerealms-client-1.2.10.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-client-1.2.10.jar",
-            "sha256": "c3ef90fc968d4203553d2ce37c88837dc389fbd3d58eb44c2275e162e3e05bf9"
+            "name": "ninerealms-client-1.2.11.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-client-1.2.11.jar",
+            "sha256": "e328062b2cef6f79e786a170a04804f88e935226c323b71db881edbe571eca5b"
         },
         {
             "id": "ninerealms_assets_alfheim",
@@ -59,11 +59,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "九界遊俠特效素材",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "desc": "九界遊俠技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-            "name": "ninerealms-assets-alfheim-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-alfheim-1.0.0.jar",
-            "sha256": "9ca6f2f94bc3ee18ba183f27b85b94629bcf6c31dce19da33998df5470039597"
+            "name": "ninerealms-assets-alfheim-1.1.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-alfheim-1.1.0.jar",
+            "sha256": "94d35a9216df4f292527b841f69ff5bba5ffc096cbdf8ad834087627943aee07"
         },
         {
             "id": "ninerealms_assets_vanaheim",
@@ -71,11 +71,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "九界祭司特效素材",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "desc": "九界祭司技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-            "name": "ninerealms-assets-vanaheim-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-vanaheim-1.0.0.jar",
-            "sha256": "db42e8acca13012c3289579547a24c8cc7a1b4b072b34d65c5243bde3f4c6be8"
+            "name": "ninerealms-assets-vanaheim-1.1.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-vanaheim-1.1.0.jar",
+            "sha256": "4bb2eb18a6fd8b5367f8f73d7f66e950251eb438780af421f4520d757c81f9ed"
         },
         {
             "id": "ninerealms_assets_helheim",
@@ -83,11 +83,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "九界亡魂使者特效素材",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "desc": "九界亡魂使者技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-            "name": "ninerealms-assets-helheim-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-helheim-1.0.0.jar",
-            "sha256": "ce9f7b559ea7366b083f855fed77f023c584905950a39146c34b4adcf8370e3c"
+            "name": "ninerealms-assets-helheim-1.1.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-helheim-1.1.0.jar",
+            "sha256": "fd4fc2802528bd34da7ced38052b9097769d1b950fad892590bfd714d9dadcab"
         },
         {
             "id": "ninerealms_assets_midgard",
@@ -95,11 +95,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "九界龍騎士特效素材",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "desc": "九界龍騎士技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-            "name": "ninerealms-assets-midgard-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-midgard-1.0.0.jar",
-            "sha256": "9e390710e00c05b111e48917c2b475175b4c37a0a884f1e552376e395a5b4085"
+            "name": "ninerealms-assets-midgard-1.1.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-midgard-1.1.0.jar",
+            "sha256": "b3b130f0d287953fe0d159bbb47086390c62912f5911423784141173c67a5ab4"
         },
         {
             "id": "ninerealms_assets_niflheim",
@@ -107,11 +107,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "九界魔導士特效素材",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "desc": "九界魔導士技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-            "name": "ninerealms-assets-niflheim-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-niflheim-1.0.0.jar",
-            "sha256": "4c42b8abd5ec79e8097429c87327a039606cca472aba46dbd2e63d44795b6543"
+            "name": "ninerealms-assets-niflheim-1.1.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-niflheim-1.1.0.jar",
+            "sha256": "2bc3c7a6dc9029887d883d459d66bf436a71d76d8a22e619ab21080e1db30756"
         },
         {
             "id": "ninerealms_assets_svartalfheim",
@@ -119,11 +119,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "九界奇點魔匠特效素材",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "desc": "九界奇點魔匠技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-            "name": "ninerealms-assets-svartalfheim-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-svartalfheim-1.0.0.jar",
-            "sha256": "88e2479a342b9fc02d1e84561796fe274c3f5dfd7c2a1dffab170ac4fb3eeaa2"
+            "name": "ninerealms-assets-svartalfheim-1.1.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-svartalfheim-1.1.0.jar",
+            "sha256": "6a8af56c5e7ebf6493bff3022506034ad921f8e105a1e5e2202445cb9d6cc504"
         },
         {
             "id": "ninerealms_assets_tier1",
@@ -131,11 +131,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "九界一轉職業特效素材",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "desc": "九界一轉職業技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-            "name": "ninerealms-assets-tier1-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-tier1-1.0.0.jar",
-            "sha256": "987c7b61df836558e596d4d1b79c1de11b24c75eaffb84fa01f4c1ecb0e0c4e2"
+            "name": "ninerealms-assets-tier1-1.1.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-tier1-1.1.0.jar",
+            "sha256": "992dbb09a4b02ace01638512880ad6d60a2fcc261f559a3e9eb651ececeee60d"
         },
         {
             "id": "ninerealms_assets_jotunheim",
@@ -143,11 +143,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "九界巨靈特效素材",
-            "version": "1.0.1",
+            "version": "1.1.0",
             "desc": "九界巨靈技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-            "name": "ninerealms-assets-jotunheim-1.0.1.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-jotunheim-1.0.1.jar",
-            "sha256": "b60f6eeeb1d5a7a350c54e1476e8cbe4120cd2c9aa94bec7e098c2653f3dde33"
+            "name": "ninerealms-assets-jotunheim-1.1.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-jotunheim-1.1.0.jar",
+            "sha256": "cfcc8b8b4bdeead5f937d0cc063b8ca91568a9923891d380c13a3fb3e31d075b"
         },
         {
             "id": "ninerealms_assets_asgard",
@@ -155,11 +155,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "九界女武神特效素材",
-            "version": "1.0.1",
+            "version": "1.1.0",
             "desc": "九界女武神技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-            "name": "ninerealms-assets-asgard-1.0.1.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-asgard-1.0.1.jar",
-            "sha256": "aa043bb0170a4cc668e6ba53e4614610221b1402fba920a9132be880659844fc"
+            "name": "ninerealms-assets-asgard-1.1.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-asgard-1.1.0.jar",
+            "sha256": "1651c5cfe22ad5ce5abd503af955addfb3f17356869d50897770aeae5529174c"
         },
         {
             "id": "wardrobe_client",
