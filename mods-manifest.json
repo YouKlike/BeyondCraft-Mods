@@ -83,11 +83,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "九界亡魂使者特效素材",
-            "version": "1.1.0",
+            "version": "1.1.1",
             "desc": "九界亡魂使者技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-            "name": "ninerealms-assets-helheim-1.1.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-helheim-1.1.0.jar",
-            "sha256": "fd4fc2802528bd34da7ced38052b9097769d1b950fad892590bfd714d9dadcab"
+            "name": "ninerealms-assets-helheim-1.1.1.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-helheim-1.1.1.jar",
+            "sha256": "11331d45023022706217eadef94f3a6bb07fe8be805040b1a32ca5ad5b4c1c4d"
         },
         {
             "id": "ninerealms_assets_midgard",
