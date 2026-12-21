@@ -95,11 +95,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "九界龍騎士特效素材",
-            "version": "1.1.0",
+            "version": "1.1.1",
             "desc": "九界龍騎士技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-            "name": "ninerealms-assets-midgard-1.1.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-midgard-1.1.0.jar",
-            "sha256": "b3b130f0d287953fe0d159bbb47086390c62912f5911423784141173c67a5ab4"
+            "name": "ninerealms-assets-midgard-1.1.1.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-midgard-1.1.1.jar",
+            "sha256": "f389bdc479929226b6b26c31ce56456641a00637e74c1278b76a31e087985a02"
         },
         {
             "id": "ninerealms_assets_niflheim",
