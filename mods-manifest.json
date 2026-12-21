@@ -26,8 +26,8 @@
             "version": "1.1.7",
             "desc": "伺服器核心專屬介面，整合雕金星夜主選單、彼岸商會全球市場三欄交易介面（信箱與原版物品全面中文化）、工作職業 8 分頁介面、鍛造工坊（60FPS 打鐵 QTE）、屬性收藏品圖鑑、釣魚系統、異次元倉庫，以及全新一體式雙欄羊皮紙飾品背包介面（按 E 秒開無閃爍、頂部裝備方案與星鑽錢包、置中放大 3D 角色展示與整齊盔甲/飾品/主副手/自動食物欄、雙欄玩家總數值含玩家傷害與防禦值、按住左 Shift 檢視物品出處與用途、右側冒險背包與一鍵整理/工作台/修理）。 新增商會風格抽獎中心與捲動開箱動畫（需伺服端 BianCratesBridge，輸入 /bclottery）。",
             "name": "bian-fabric-menu-mod-1.1.7.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/733b582e085cc27afb7f0f9750fece263c9c0426/mods/bian-fabric-menu-mod-1.1.7.jar",
-            "sha256": "9d89c571794f6c01b7c38e1495b74e9018204b4dc16f50e6ed98ea060901c637"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/074a8b97d29e00bb010c5e90cf7d86b6f8020f6b/mods/bian-fabric-menu-mod-1.1.7.jar",
+            "sha256": "c1aafee13bebda191e93c4e5b88f17c75e862e6f5dbefb6e6e2718b3e6378cea"
         },
         {
             "id": "foliadungeon_client",
@@ -220,6 +220,30 @@
             "name": "punchy-3.2c-fabric-1.21.11.jar",
             "url": "https://cdn.modrinth.com/data/8aoMKplv/versions/hrj1USSC/punchy-3.2c-fabric-1.21.11.jar",
             "sha256": "1c63b6c79e6c6ccefb88d18de62cbf5e96b3e0c03400c15279aac7ebf2d2bec3"
+        },
+        {
+            "id": "entity_texture_features",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "Entity Texture Features",
+            "desc": "Fresh Animations 第三人稱玩家與生物動畫所需的支援模組。",
+            "name": "entity_texture_features-7.2.11-1.21.11-fabric.jar",
+            "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/DnMtulv7/entity_texture_features-7.2.11-1.21.11-fabric.jar",
+            "sha256": "118ee8daacdc3ef5fdf37d334b480ae0ebf659e9dcf33b255b84310c2d483928",
+            "version": "7.2.11-fabric-1.21.11"
+        },
+        {
+            "id": "entity_model_features",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "Entity Model Features",
+            "desc": "Fresh Animations 第三人稱玩家與生物動畫所需的支援模組。",
+            "name": "entity_model_features-3.3.17-1.21.11-fabric.jar",
+            "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/jf3O5VUC/entity_model_features-3.3.17-1.21.11-fabric.jar",
+            "sha256": "cce28fec0f249f5df440a0d7ef22afa5cffebcf5cd985e0083a087df8fced8d7",
+            "version": "3.3.17-fabric-1.21.11"
         }
     ],
     "resourcePacks": [
@@ -227,6 +251,16 @@
             "name": "BeyondCraft-Nexo.zip",
             "url": "http://beyond.mcsky.tw:8782/7cc1ae17f80c9a5d28ea4f109be7a646c5cb180b.zip",
             "sha1": "7cc1ae17f80c9a5d28ea4f109be7a646c5cb180b"
+        },
+        {
+            "name": "FreshAnimations_v1.11.2_1.20+.zip",
+            "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/HC1XRKGD/FreshAnimations_v1.11.2_1.20%2B.zip",
+            "sha256": "3a36e09638aa72f3b6e36fcfbcb4f9a3ba31a03b09e777466034bf75827c157e"
+        },
+        {
+            "name": "FA+Player-v1.1.zip",
+            "url": "https://cdn.modrinth.com/data/TAIMVZCL/versions/Wj7NeGjP/FA%2BPlayer-v1.1.zip",
+            "sha256": "9ee3ae5b2fe5cd980e4041429dc66d88243f5f2420e2814e5361c746ad937f33"
         }
     ]
 }
