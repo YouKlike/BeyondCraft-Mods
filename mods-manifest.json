@@ -1,136 +1,220 @@
 {
-  "launcherVersion": "v1.8.1",
-  "launcherDownloadUrl": "https://github.com/YouKlike/BeyondCraft-Launcher/releases/latest",
-  "mcVersion": "1.21.11",
-  "fabricLoader": "0.18.4",
-  "cleanExtraMods": true,
-  "mods": [
-    {
-      "id": "core_api",
-      "required": true,
-      "category": "required",
-      "catLabel": "必要",
-      "displayName": "核心介面支援庫 (Fabric API)",
-      "version": "v0.141.1+1.21.11",
-      "desc": "模組通訊與介面渲染必備基礎函式庫。",
-      "name": "fabric-api-0.141.1+1.21.11.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/fabric-api-0.141.1%2B1.21.11.jar",
-      "sha256": "6a577f83bd8b33c9404127d16531acc9c4195f47de0395957c9d4cd09d7b98c6"
-    },
-    {
-      "id": "bian_menu",
-      "required": true,
-      "category": "required",
-      "catLabel": "必要",
-      "displayName": "彼岸世界專屬選單 MOD",
-      "version": "1.1.7",
-      "desc": "伺服器核心專屬介面，整合雕金星夜主選單、彼岸商會全球市場三欄交易介面（信箱與原版物品全面中文化）、工作職業 8 分頁介面、鍛造工坊（60FPS 打鐵 QTE）、屬性收藏品圖鑑、釣魚系統、異次元倉庫，以及全新一體式雙欄羊皮紙飾品背包介面（按 E 秒開無閃爍、頂部裝備方案與星鑽錢包、置中放大 3D 角色展示與整齊盔甲/飾品/主副手/自動食物欄、雙欄玩家總數值含玩家傷害與防禦值、按住左 Shift 檢視物品出處與用途、右側冒險背包與一鍵整理/工作台/修理）。 新增商會風格抽獎中心與捲動開箱動畫（需伺服端 BianCratesBridge，輸入 /bclottery）。",
-      "name": "bian-fabric-menu-mod-1.1.7.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/fef1dcfd997820ef054a75bf6d391fb9935585da/mods/bian-fabric-menu-mod-1.1.7.jar",
-      "sha256": "0bcd12bef274b90c294a69720b3e1799d987c098feed52108579128d4946512d"
-    },
-    {
-      "id": "foliadungeon_client",
-      "required": true,
-      "category": "required",
-      "catLabel": "必要",
-      "displayName": "FoliaDungeon 九界介面模組",
-      "version": "v1.1.8",
-      "desc": "九界 RPG 介面（血魔框、技能欄、隊伍、任務）、Boss 血條、攻擊預警、九界氛圍、特效與模型、擲骰／傳送／副本大廳畫面。",
-      "name": "foliadungeon-client-1.1.8.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/foliadungeon-client-1.1.8.jar",
-      "sha256": "d0353616c28d477aece79ac9267068b75b87d829c0d92b68611644a94099e742"
-    },
-    {
-      "id": "ninerealms_client",
-      "required": true,
-      "category": "required",
-      "catLabel": "必要",
-      "displayName": "九界打擊感模組",
-      "version": "1.2.9",
-      "desc": "九界職業的客戶端：技能快捷鍵、範圍指示、蓄力與引導、衝刺預測、施法動作、世界特效、打擊停格與傷害數字。",
-      "name": "ninerealms-client-1.2.9.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-client-1.2.9.jar",
-      "sha256": "76e8264b6b7aaf031ff9559b46dfd9265e41c438de633c3ef28e8885e376e846"
-    },
-    {
-      "id": "ninerealms_assets_jotunheim",
-      "required": true,
-      "category": "required",
-      "catLabel": "必要",
-      "displayName": "九界巨靈特效素材",
-      "version": "1.0.1",
-      "desc": "九界巨靈技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-      "name": "ninerealms-assets-jotunheim-1.0.1.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-jotunheim-1.0.1.jar",
-      "sha256": "b60f6eeeb1d5a7a350c54e1476e8cbe4120cd2c9aa94bec7e098c2653f3dde33"
-    },
-    {
-      "id": "ninerealms_assets_asgard",
-      "required": true,
-      "category": "required",
-      "catLabel": "必要",
-      "displayName": "九界女武神特效素材",
-      "version": "1.0.1",
-      "desc": "九界女武神技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-      "name": "ninerealms-assets-asgard-1.0.1.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-asgard-1.0.1.jar",
-      "sha256": "aa043bb0170a4cc668e6ba53e4614610221b1402fba920a9132be880659844fc"
-    },
-    {
-      "id": "wardrobe_client",
-      "required": true,
-      "category": "required",
-      "catLabel": "必要",
-      "displayName": "時裝衣櫃模組",
-      "version": "v1.0.0",
-      "desc": "Wardrobe 時裝的原生衣櫃畫面：3D 角色按住拖曳旋轉、滾輪縮放、部位與品質分類、試穿、染色、Esc 關閉；O 鍵或 /cosmetic 開啟。",
-      "name": "wardrobe-client-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/wardrobe-client-1.0.0.jar",
-      "sha256": "471355f2481f702f2bf6dc1c5e6b31a4fdfc72dcad385e4edb0d4840606b602a"
-    },
-    {
-      "id": "crate_client",
-      "required": true,
-      "category": "required",
-      "catLabel": "必要",
-      "displayName": "九界抽獎介面",
-      "version": "v1.0.0",
-      "desc": "抽獎箱的原生畫面：抽獎選單（真物品圖示、原版物品說明、機率、保底）與 CSGO 滑動開箱（單抽、五連抽），開光影也能用；開箱中 Esc 跳過動畫。",
-      "name": "crate-client-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/crate-client-1.0.0.jar",
-      "sha256": "36359953926f9c805809a058600b805afc0dce58514169854d771fe444ece5aa"
-    },
-    {
-      "id": "folia_damage_indicator",
-      "required": true,
-      "category": "required",
-      "catLabel": "必要",
-      "displayName": "傷害字體與圖示模組",
-      "version": "v1.1.0",
-      "desc": "與伺服器 FoliaDamageIndicator 連動的客戶端傷害數字渲染器：60+ FPS 物理拋物線、暴擊放大與微震動、平滑淡出與 16x16 屬性圖示（物理、暴擊、魔法、火焰、中毒、弓箭、墜落、紅色治療）。",
-      "name": "folia-damage-indicator-fabric-1.1.0.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/folia-damage-indicator-fabric-1.1.0.jar",
-      "sha256": "f05b074c804db4e4cb3ba1c1537e77819c02021dc6e129bbe7e15a4112c246c9"
-    },
-    {
-      "id": "ninerealms_quests_client",
-      "required": true,
-      "category": "required",
-      "catLabel": "必要",
-      "displayName": "九界任務對話與追蹤介面",
-      "version": "v1.0.0",
-      "desc": "NineRealmsQuests 專屬北歐金邊磨砂深色客戶端：NPC 鏡頭特寫＋3D 實體預覽互動對話框、逐字打字機特效、右側精緻任務追蹤 HUD 與即時方向羅盤。",
-      "name": "ninerealms-quests-client-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-quests-client-1.0.0.jar",
-      "sha256": "d69a80b00c747196446c4fc84f722162097e82a86132a60da5a75184fefcad05"
-    }
-  ],
-  "resourcePacks": [
-    {
-      "name": "BeyondCraft-Nexo.zip",
-      "url": "http://beyond.mcsky.tw:8782/7cc1ae17f80c9a5d28ea4f109be7a646c5cb180b.zip",
-      "sha1": "7cc1ae17f80c9a5d28ea4f109be7a646c5cb180b"
-    }
-  ]
+    "launcherVersion": "v1.8.1",
+    "launcherDownloadUrl": "https://github.com/YouKlike/BeyondCraft-Launcher/releases/latest",
+    "mcVersion": "1.21.11",
+    "fabricLoader": "0.18.4",
+    "cleanExtraMods": true,
+    "mods": [
+        {
+            "id": "core_api",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "核心介面支援庫 (Fabric API)",
+            "version": "v0.141.1+1.21.11",
+            "desc": "模組通訊與介面渲染必備基礎函式庫。",
+            "name": "fabric-api-0.141.1+1.21.11.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/fabric-api-0.141.1%2B1.21.11.jar",
+            "sha256": "6a577f83bd8b33c9404127d16531acc9c4195f47de0395957c9d4cd09d7b98c6"
+        },
+        {
+            "id": "bian_menu",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "彼岸世界專屬選單 MOD",
+            "version": "1.1.7",
+            "desc": "伺服器核心專屬介面，整合雕金星夜主選單、彼岸商會全球市場三欄交易介面（信箱與原版物品全面中文化）、工作職業 8 分頁介面、鍛造工坊（60FPS 打鐵 QTE）、屬性收藏品圖鑑、釣魚系統、異次元倉庫，以及全新一體式雙欄羊皮紙飾品背包介面（按 E 秒開無閃爍、頂部裝備方案與星鑽錢包、置中放大 3D 角色展示與整齊盔甲/飾品/主副手/自動食物欄、雙欄玩家總數值含玩家傷害與防禦值、按住左 Shift 檢視物品出處與用途、右側冒險背包與一鍵整理/工作台/修理）。 新增商會風格抽獎中心與捲動開箱動畫（需伺服端 BianCratesBridge，輸入 /bclottery）。",
+            "name": "bian-fabric-menu-mod-1.1.7.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/fef1dcfd997820ef054a75bf6d391fb9935585da/mods/bian-fabric-menu-mod-1.1.7.jar",
+            "sha256": "0bcd12bef274b90c294a69720b3e1799d987c098feed52108579128d4946512d"
+        },
+        {
+            "id": "foliadungeon_client",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "FoliaDungeon 九界介面模組",
+            "version": "v1.1.8",
+            "desc": "九界 RPG 介面（血魔框、技能欄、隊伍、任務）、Boss 血條、攻擊預警、九界氛圍、特效與模型、擲骰／傳送／副本大廳畫面。",
+            "name": "foliadungeon-client-1.1.8.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/foliadungeon-client-1.1.8.jar",
+            "sha256": "d0353616c28d477aece79ac9267068b75b87d829c0d92b68611644a94099e742"
+        },
+        {
+            "id": "ninerealms_client",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "九界打擊感模組",
+            "version": "1.2.10",
+            "desc": "九界職業的客戶端：技能快捷鍵、範圍指示、蓄力與引導、衝刺預測、施法動作、世界特效、打擊停格與傷害數字。新增第一人稱畫面效果：被擊飛會頭暈、大範圍爆炸會耳鳴、凍結時螢幕結霜（/nrfx 0~100 調整強度，0 關閉）。",
+            "name": "ninerealms-client-1.2.10.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-client-1.2.10.jar",
+            "sha256": "c3ef90fc968d4203553d2ce37c88837dc389fbd3d58eb44c2275e162e3e05bf9"
+        },
+        {
+            "id": "ninerealms_assets_alfheim",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "九界遊俠特效素材",
+            "version": "1.0.0",
+            "desc": "九界遊俠技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
+            "name": "ninerealms-assets-alfheim-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-alfheim-1.0.0.jar",
+            "sha256": "9ca6f2f94bc3ee18ba183f27b85b94629bcf6c31dce19da33998df5470039597"
+        },
+        {
+            "id": "ninerealms_assets_vanaheim",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "九界祭司特效素材",
+            "version": "1.0.0",
+            "desc": "九界祭司技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
+            "name": "ninerealms-assets-vanaheim-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-vanaheim-1.0.0.jar",
+            "sha256": "db42e8acca13012c3289579547a24c8cc7a1b4b072b34d65c5243bde3f4c6be8"
+        },
+        {
+            "id": "ninerealms_assets_helheim",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "九界亡魂使者特效素材",
+            "version": "1.0.0",
+            "desc": "九界亡魂使者技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
+            "name": "ninerealms-assets-helheim-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-helheim-1.0.0.jar",
+            "sha256": "ce9f7b559ea7366b083f855fed77f023c584905950a39146c34b4adcf8370e3c"
+        },
+        {
+            "id": "ninerealms_assets_midgard",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "九界龍騎士特效素材",
+            "version": "1.0.0",
+            "desc": "九界龍騎士技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
+            "name": "ninerealms-assets-midgard-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-midgard-1.0.0.jar",
+            "sha256": "9e390710e00c05b111e48917c2b475175b4c37a0a884f1e552376e395a5b4085"
+        },
+        {
+            "id": "ninerealms_assets_niflheim",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "九界魔導士特效素材",
+            "version": "1.0.0",
+            "desc": "九界魔導士技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
+            "name": "ninerealms-assets-niflheim-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-niflheim-1.0.0.jar",
+            "sha256": "4c42b8abd5ec79e8097429c87327a039606cca472aba46dbd2e63d44795b6543"
+        },
+        {
+            "id": "ninerealms_assets_svartalfheim",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "九界奇點魔匠特效素材",
+            "version": "1.0.0",
+            "desc": "九界奇點魔匠技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
+            "name": "ninerealms-assets-svartalfheim-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-svartalfheim-1.0.0.jar",
+            "sha256": "88e2479a342b9fc02d1e84561796fe274c3f5dfd7c2a1dffab170ac4fb3eeaa2"
+        },
+        {
+            "id": "ninerealms_assets_tier1",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "九界一轉職業特效素材",
+            "version": "1.0.0",
+            "desc": "九界一轉職業技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
+            "name": "ninerealms-assets-tier1-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-tier1-1.0.0.jar",
+            "sha256": "987c7b61df836558e596d4d1b79c1de11b24c75eaffb84fa01f4c1ecb0e0c4e2"
+        },
+        {
+            "id": "ninerealms_assets_jotunheim",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "九界巨靈特效素材",
+            "version": "1.0.1",
+            "desc": "九界巨靈技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
+            "name": "ninerealms-assets-jotunheim-1.0.1.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-jotunheim-1.0.1.jar",
+            "sha256": "b60f6eeeb1d5a7a350c54e1476e8cbe4120cd2c9aa94bec7e098c2653f3dde33"
+        },
+        {
+            "id": "ninerealms_assets_asgard",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "九界女武神特效素材",
+            "version": "1.0.1",
+            "desc": "九界女武神技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
+            "name": "ninerealms-assets-asgard-1.0.1.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-asgard-1.0.1.jar",
+            "sha256": "aa043bb0170a4cc668e6ba53e4614610221b1402fba920a9132be880659844fc"
+        },
+        {
+            "id": "wardrobe_client",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "時裝衣櫃模組",
+            "version": "v1.0.0",
+            "desc": "Wardrobe 時裝的原生衣櫃畫面：3D 角色按住拖曳旋轉、滾輪縮放、部位與品質分類、試穿、染色、Esc 關閉；O 鍵或 /cosmetic 開啟。",
+            "name": "wardrobe-client-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/wardrobe-client-1.0.0.jar",
+            "sha256": "471355f2481f702f2bf6dc1c5e6b31a4fdfc72dcad385e4edb0d4840606b602a"
+        },
+        {
+            "id": "crate_client",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "九界抽獎介面",
+            "version": "v1.0.0",
+            "desc": "抽獎箱的原生畫面：抽獎選單（真物品圖示、原版物品說明、機率、保底）與 CSGO 滑動開箱（單抽、五連抽），開光影也能用；開箱中 Esc 跳過動畫。",
+            "name": "crate-client-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/crate-client-1.0.0.jar",
+            "sha256": "36359953926f9c805809a058600b805afc0dce58514169854d771fe444ece5aa"
+        },
+        {
+            "id": "folia_damage_indicator",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "傷害字體與圖示模組",
+            "version": "v1.1.0",
+            "desc": "與伺服器 FoliaDamageIndicator 連動的客戶端傷害數字渲染器：60+ FPS 物理拋物線、暴擊放大與微震動、平滑淡出與 16x16 屬性圖示（物理、暴擊、魔法、火焰、中毒、弓箭、墜落、紅色治療）。",
+            "name": "folia-damage-indicator-fabric-1.1.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/folia-damage-indicator-fabric-1.1.0.jar",
+            "sha256": "f05b074c804db4e4cb3ba1c1537e77819c02021dc6e129bbe7e15a4112c246c9"
+        },
+        {
+            "id": "ninerealms_quests_client",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "九界任務對話與追蹤介面",
+            "version": "v1.0.0",
+            "desc": "NineRealmsQuests 專屬北歐金邊磨砂深色客戶端：NPC 鏡頭特寫＋3D 實體預覽互動對話框、逐字打字機特效、右側精緻任務追蹤 HUD 與即時方向羅盤。",
+            "name": "ninerealms-quests-client-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-quests-client-1.0.0.jar",
+            "sha256": "d69a80b00c747196446c4fc84f722162097e82a86132a60da5a75184fefcad05"
+        }
+    ],
+    "resourcePacks": [
+        {
+            "name": "BeyondCraft-Nexo.zip",
+            "url": "http://beyond.mcsky.tw:8782/7cc1ae17f80c9a5d28ea4f109be7a646c5cb180b.zip",
+            "sha1": "7cc1ae17f80c9a5d28ea4f109be7a646c5cb180b"
+        }
+    ]
 }
