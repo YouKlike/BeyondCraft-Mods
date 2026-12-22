@@ -95,11 +95,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "九界龍騎士特效素材",
-            "version": "1.1.3",
+            "version": "1.1.4",
             "desc": "九界龍騎士技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-            "name": "ninerealms-assets-midgard-1.1.3.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-midgard-1.1.3.jar",
-            "sha256": "b7318221975bc27fa1e67e7caa281735db998aa11b7e9da53c5d5818e6f887ab"
+            "name": "ninerealms-assets-midgard-1.1.4.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-midgard-1.1.4.jar",
+            "sha256": "16e4b6d853821c20e4354280544254473f247f112caf90e168ef0a1292e62647"
         },
         {
             "id": "ninerealms_assets_niflheim",
@@ -119,11 +119,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "九界奇點魔匠特效素材",
-            "version": "1.1.0",
+            "version": "1.1.1",
             "desc": "九界奇點魔匠技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-            "name": "ninerealms-assets-svartalfheim-1.1.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-svartalfheim-1.1.0.jar",
-            "sha256": "6a8af56c5e7ebf6493bff3022506034ad921f8e105a1e5e2202445cb9d6cc504"
+            "name": "ninerealms-assets-svartalfheim-1.1.1.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-svartalfheim-1.1.1.jar",
+            "sha256": "6763356aa4dc80ae165f2ad494d57f70894a34ff57482342a5bfcba879135553"
         },
         {
             "id": "ninerealms_assets_tier1",
@@ -143,11 +143,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "九界巨靈特效素材",
-            "version": "1.1.0",
+            "version": "1.1.1",
             "desc": "九界巨靈技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-            "name": "ninerealms-assets-jotunheim-1.1.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-jotunheim-1.1.0.jar",
-            "sha256": "cfcc8b8b4bdeead5f937d0cc063b8ca91568a9923891d380c13a3fb3e31d075b"
+            "name": "ninerealms-assets-jotunheim-1.1.1.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-jotunheim-1.1.1.jar",
+            "sha256": "bc013ee2a1ba6441f375defcb7feedd77ac1232f189453f825ae82940e89bef3"
         },
         {
             "id": "ninerealms_assets_asgard",
