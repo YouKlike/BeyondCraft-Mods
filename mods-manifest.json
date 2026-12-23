@@ -59,11 +59,11 @@
           "category": "required",
           "catLabel": "必要",
           "displayName": "九界技能特效素材（全職業）",
-          "version": "2.0.0",
+          "version": "2.1.0",
           "desc": "九界全職業技能特效的模型與材質（只有資源，搭配九界打擊感模組使用）。",
-          "name": "ninerealms-assets-2.0.0.jar",
-          "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-2.0.0.jar",
-          "sha256": "04129499154a6a5188acbabd79baaf2fe49e3a880a1836e16e683d790421a320"
+          "name": "ninerealms-assets-2.1.0.jar",
+          "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-assets-2.1.0.jar",
+          "sha256": "fdba00262ec99257555804a61c3f27a30c1d1898c286d6651d4bee0c8d066a5d"
         },
         {
             "id": "wardrobe_client",
