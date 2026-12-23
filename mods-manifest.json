@@ -23,11 +23,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸世界專屬選單 MOD",
-            "version": "1.1.10",
-            "desc": "伺服器核心專屬介面，整合雕金星夜主選單、彼岸商會全球市場三欄交易介面（信箱與原版物品全面中文化）、工作職業 8 分頁介面、鍛造工坊（60FPS 打鐵 QTE）、屬性收藏品圖鑑、釣魚系統、異次元倉庫，以及全新一體式雙欄羊皮紙飾品背包介面（按 E 秒開無閃爍、頂部裝備方案與星鑽錢包、置中放大 3D 角色展示與整齊盔甲/飾品/主副手/自動食物欄、雙欄玩家總數值含玩家傷害與防禦值、按住左 Shift 檢視物品出處與用途、右側冒險背包與一鍵整理/工作台/修理）。 新增商會風格抽獎中心與捲動開箱動畫（需伺服端 BianCratesBridge，輸入 /bclottery）。 新增符文之門裝備強化介面（需伺服端 AuraTemplates 1.0.10），強化過的裝備圖示左上角顯示 +N。",
-            "name": "bian-fabric-menu-mod-1.1.10.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/bian-fabric-menu-mod-1.1.10.jar",
-            "sha256": "eb217c839056a08dd6691368bef0fc6b1f783bf69cb2d8a4287a960c5d26730b"
+            "version": "1.1.11",
+            "desc": "伺服器核心專屬介面，整合雕金星夜主選單、彼岸商會全球市場三欄交易介面（信箱與原版物品全面中文化）、工作職業 8 分頁介面、鍛造工坊（60FPS 打鐵 QTE）、屬性收藏品圖鑑、釣魚系統、異次元倉庫，以及全新一體式雙欄羊皮紙飾品背包介面（按 E 秒開無閃爍、頂部裝備方案與星鑽錢包、置中放大 3D 角色展示與整齊盔甲/飾品/主副手/自動食物欄、雙欄玩家總數值含玩家傷害與防禦值、按住左 Shift 檢視物品出處與用途、右側冒險背包與一鍵整理/工作台/修理）。 新增商會風格抽獎中心與捲動開箱動畫（需伺服端 BianCratesBridge，輸入 /bclottery）。 新增符文之門裝備強化介面（需伺服端 AuraTemplates 1.0.10），強化過的裝備圖示左上角顯示強化等級。",
+            "name": "bian-fabric-menu-mod-1.1.11.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/bian-fabric-menu-mod-1.1.11.jar",
+            "sha256": "8d7b69c37d118107787aea938d05731d0aac3bb3dcfc5cdef3261132a0b9b3b0"
         },
         {
             "id": "foliadungeon_client",
