@@ -23,11 +23,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸世界專屬選單 MOD",
-            "version": "1.1.14",
+            "version": "1.1.15",
             "desc": "伺服器核心專屬介面，整合雕金星夜主選單、彼岸商會全球市場三欄交易介面（信箱與原版物品全面中文化）、工作職業 8 分頁介面、鍛造工坊（60FPS 打鐵 QTE）、屬性收藏品圖鑑、釣魚系統、異次元倉庫，以及全新一體式雙欄羊皮紙飾品背包介面（按 E 秒開無閃爍、頂部裝備方案與星鑽錢包、置中放大 3D 角色展示與整齊盔甲/飾品/主副手/自動食物欄、雙欄玩家總數值含玩家傷害與防禦值、按住左 Shift 檢視物品出處與用途、右側冒險背包與一鍵整理/工作台/修理）。 新增商會風格抽獎中心與捲動開箱動畫（需伺服端 BianCratesBridge，輸入 /bclottery）。 新增符文之門裝備強化介面（需伺服端 AuraTemplates 1.0.10），強化過的裝備圖示左上角顯示強化等級。 鐵匠工坊的精煉、鑲嵌、修復、分解、幻化、圖鑑與鍛造大廳全面換上北歐符文介面與清晰字體。 九種武器各有專屬連段砍擊動作；手持 RPG 武器輕點 Shift 可翻滾或墊步閃避並消耗體力（需伺服端 AuraTemplates 1.0.12），揮刀帶有刀光。",
-            "name": "bian-fabric-menu-mod-1.1.14.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/bian-fabric-menu-mod-1.1.14.jar",
-            "sha256": "15992d0514a21ff5b70133bf268766cfd24a0ddbf91b0e959161f27d93b3488d"
+            "name": "bian-fabric-menu-mod-1.1.15.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/bian-fabric-menu-mod-1.1.15.jar",
+            "sha256": "ff0f42bb2fc915d8ba40349483b45645ac6cebe8d58adc9bf5959fa4add64a52"
         },
         {
             "id": "foliadungeon_client",
