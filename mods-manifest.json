@@ -35,11 +35,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "FoliaDungeon 九界介面模組",
-            "version": "v1.1.9",
-            "desc": "九界 RPG 介面（血魔框、技能欄、隊伍、任務）、Boss 血條、攻擊預警、九界氛圍、特效與模型、擲骰／傳送／副本大廳畫面。",
-            "name": "foliadungeon-client-1.1.9.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/foliadungeon-client-1.1.9.jar",
-            "sha256": "7605e2afcca39b6d9db9e743af487c59f855bc7096aede341341d3503e24e9eb"
+            "version": "v1.1.10",
+            "desc": "九界 RPG 介面（血魔框、技能欄、隊伍、任務）、Boss 血條、攻擊預警、九界氛圍、特效與模型、擲骰／傳送／副本大廳畫面。按 F9 可以自己調整玩家框、任務和隊伍框的位置。",
+            "name": "foliadungeon-client-1.1.10.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/foliadungeon-client-1.1.10.jar",
+            "sha256": "0aa378007658074f1c719bfbc90579d0ce950abeff0fbc1b6f4edf053e5399c9"
         },
         {
             "id": "ninerealms_client",
@@ -107,11 +107,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "九界任務對話與追蹤介面",
-            "version": "v1.0.0",
+            "version": "v1.0.1",
             "desc": "NineRealmsQuests 專屬北歐金邊磨砂深色客戶端：NPC 鏡頭特寫＋3D 實體預覽互動對話框、逐字打字機特效、右側精緻任務追蹤 HUD 與即時方向羅盤。",
-            "name": "ninerealms-quests-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-quests-client-1.0.0.jar",
-            "sha256": "e879acf3bc335eba85ccdb83d96cb736246cc6fab75f0e0533893811dfc13940"
+            "name": "ninerealms-quests-client-1.0.1.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/ninerealms-quests-client-1.0.1.jar",
+            "sha256": "9b71c68b6a4c330d0da131a6b81bc54801a3d6fc4800f4c55f01b05dcee8352d"
         },
         {
             "id": "punchy",
