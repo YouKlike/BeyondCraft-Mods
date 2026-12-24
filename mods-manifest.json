@@ -114,6 +114,18 @@
             "sha256": "9b71c68b6a4c330d0da131a6b81bc54801a3d6fc4800f4c55f01b05dcee8352d"
         },
         {
+            "id": "bian_pets_client",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "彼岸世界夥伴與坐騎模組",
+            "version": "v1.0.0",
+            "desc": "BianPets 專屬北歐深色介面：3D 夥伴拖曳旋轉預覽、跟隨屬性與生活加成、智慧自動撿物與忽略清單、1★～5★ 升星養成、3D 坐騎一鍵上下馬與衝刺熱鍵（P/K/G/V）、九界遠征派遣倒數與防吃裝待領箱、夥伴圖鑑與角落輕量 HUD。",
+            "name": "bian-pets-client-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/bian-pets-client-1.0.0.jar",
+            "sha256": "cdb540ba3dec683226611c686eef09afdb05134e45312495305d076564fc288b"
+        },
+        {
             "id": "punchy",
             "required": false,
             "category": "optional",
