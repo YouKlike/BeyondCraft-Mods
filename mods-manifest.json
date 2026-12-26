@@ -35,11 +35,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "FoliaDungeon 九界介面模組",
-            "version": "v1.2.0",
+            "version": "v1.2.1",
             "desc": "九界 RPG 介面（血魔框、技能欄、隊伍、任務）、Boss 血條、攻擊預警、九界氛圍、特效與模型、擲骰／傳送／副本大廳畫面。按 F9 可以自己調整玩家框、任務和隊伍框的位置。",
-            "name": "foliadungeon-client-1.2.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/foliadungeon-client-1.2.0.jar",
-            "sha256": "799dd5eed51b95f2f3393e9d323970dcfb6b16321058f02eb07cecd36f7f6309"
+            "name": "foliadungeon-client-1.2.1.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/main/mods/foliadungeon-client-1.2.1.jar",
+            "sha256": "2b8f0943e284a6179d7067447391a60ac8f9ed85fe6e51d3806357ea7c682966"
         },
         {
             "id": "ninerealms_client",
@@ -141,9 +141,9 @@
     "resourcePacks": [
         {
             "name": "BeyondCraft-Nexo.zip",
-            "url": "https://github.com/YouKlike/BeyondCraft-Mods/releases/download/pack-20261226/BeyondCraft-Nexo-20261226.zip",
-            "sha256": "a19345156868cda2db8d3ee038b523e205ea426585254c6d1e52c7053d8e16dc",
-            "sha1": "cdf733c2405d054f69804475365f2983e30adc96"
+            "url": "https://github.com/YouKlike/BeyondCraft-Mods/releases/download/pack-20261226b/BeyondCraft-Nexo-20261226b.zip",
+            "sha256": "cf45e70333d2300b8127fefef24df748664d57a42362ecc036ce41d3387c5d10",
+            "sha1": "87b679c0668fff450e11aee5e9c99b58fa537922"
         },
         {
             "name": "FreshAnimations_v1.11.2_1.20+.zip",
