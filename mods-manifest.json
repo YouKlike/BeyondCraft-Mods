@@ -141,9 +141,9 @@
     "resourcePacks": [
         {
             "name": "BeyondCraft-Nexo.zip",
-            "url": "https://github.com/YouKlike/BeyondCraft-Mods/releases/download/pack-20261227d/BeyondCraft-Nexo-20261227d.zip",
-            "sha256": "6467d5b30d90a2c1cf2cbd6cfd21c3de2b2125ba5a724b380eb059c5544ad55e",
-            "sha1": "7dcf8d623a50cdf14520c21bb709370084c30095"
+            "url": "https://github.com/YouKlike/BeyondCraft-Mods/releases/download/pack-20261228/BeyondCraft-Nexo-20261228.zip",
+            "sha256": "dc43fd7670bb1e7e8a015a3fb0c2913db453bdad1f5491d89c972e6cec198d9a",
+            "sha1": "b496ca5bb52aa47a65d3725a41242842f5a22f8e"
         },
         {
             "name": "FreshAnimations_v1.11.2_1.20+.zip",
