@@ -114,6 +114,18 @@
             "sha256": "dd668ea1d7e98d4a460c882659e8ea9254a575a1732d5f7f97d541c1d108a3ca"
         },
         {
+            "id": "bian_sky_client",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "彼岸天象與星隕模組 (BianSkyEvents)",
+            "version": "v1.0.0",
+            "desc": "生存界天象事件與星隕墜落客戶端：高空三層流動北歐極光、3D 紫金流星墜落拖尾與衝擊波、遠距星穹光柱、血月視覺與方向距離倒數 HUD（需伺服端 BianSkyEvents）。",
+            "name": "bian-sky-client-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/edf39af1f7ffe315433eef764f1c668110c1c0c2/mods/bian-sky-client-1.0.0.jar",
+            "sha256": "410021f821748f2acd58c88073c97d4f7db9f6e20f44663090bcd752bf24c491"
+        },
+        {
             "id": "punchy",
             "required": false,
             "category": "optional",
