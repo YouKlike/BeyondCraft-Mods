@@ -126,6 +126,42 @@
             "sha256": "410021f821748f2acd58c88073c97d4f7db9f6e20f44663090bcd752bf24c491"
         },
         {
+            "id": "bian_wildcraft_client",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "彼岸草藥煉金與營火烹飪模組 (BianWildcraft)",
+            "version": "v1.0.0",
+            "desc": "生存界時段／群系 3D 發光草藥（月露花、炎息草、霜語菇）、煉金師副本合劑提煉台與野外營火火候 QTE 料理介面（需伺服端 BianWildcraft）。",
+            "name": "bian-wildcraft-client-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/cd47f699f87db8f84eb93466ae5c0ac3f4968f75/mods/bian-wildcraft-client-1.0.0.jar",
+            "sha256": "ed8cc38445fa094207a9c3bb01829d89dd09b882918392e46cee6d82287c9079"
+        },
+        {
+            "id": "bian_timber_client",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "彼岸靈木與古樹伐木模組 (BianTimber)",
+            "version": "v1.0.0",
+            "desc": "生存界星紋古樹、炎心古木、寒霜古杉發光符文樹皮、弱點砍痕瞄準圈與零實體整棵樹傾倒／落葉動畫（需伺服端 BianTimber）。",
+            "name": "bian-timber-client-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/cd47f699f87db8f84eb93466ae5c0ac3f4968f75/mods/bian-timber-client-1.0.0.jar",
+            "sha256": "0b208af3924056f09ef48fe545576e82e879635112a3159776a8cb63792cb015"
+        },
+        {
+            "id": "bian_ruins_client",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "彼岸野外遺跡與符文開鎖模組 (BianRuins)",
+            "version": "v1.0.0",
+            "desc": "生存界洞穴、雪山、海底 3D 發光符文寶箱與古代石碑視覺，以及北歐同心符文轉盤開鎖 QTE 介面（需伺服端 BianRuins）。",
+            "name": "bian-ruins-client-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/cd47f699f87db8f84eb93466ae5c0ac3f4968f75/mods/bian-ruins-client-1.0.0.jar",
+            "sha256": "75eea18e93b7e420dc47f8c1d7ef7b81e50a72376023c063d7cf38f6eb5d6684"
+        },
+        {
             "id": "punchy",
             "required": false,
             "category": "optional",
