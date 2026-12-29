@@ -102,6 +102,18 @@
             "sha256": "09310f1329ffbd545d7e5d5cfe5a1b81903dbab6918e83561d8c52b0e5f450a7"
         },
         {
+            "id": "bian_ores_client",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "彼岸特殊礦物系統模組 (BianOres)",
+            "version": "v1.0.0",
+            "desc": "彼岸世界特殊礦物客戶端：零實體 3D 自發光晶簇礦脈、多階段剝落外觀、北歐磨砂準心資訊 HUD、弱點暴擊光環與蹲下右鍵礦脈共鳴掃描（需伺服端 BianOres）。",
+            "name": "bian-ores-client-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/b2a440aa99563f74d4e442faf1442e2c2a848ec6/mods/bian-ores-client-1.0.0.jar",
+            "sha256": "dd668ea1d7e98d4a460c882659e8ea9254a575a1732d5f7f97d541c1d108a3ca"
+        },
+        {
             "id": "punchy",
             "required": false,
             "category": "optional",
