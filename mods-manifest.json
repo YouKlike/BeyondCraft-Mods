@@ -214,12 +214,12 @@
             "required": true,
             "category": "required",
             "catLabel": "必要",
-            "displayName": "彼岸核心生活（領地升級・四季・每日委託）",
-            "version": "v1.0.0",
-            "desc": "2× 鎏金北歐三合一生活系統：領地經營升級面板（農作加速與庇護光環）、四季權威常駐角標 HUD 與總覽、冒險家每日委託板（本人真實產出防刷）。需伺服端 BianRealmLife。",
+            "displayName": "彼岸核心生活（星圖・圖鑑配方・領地・委託・四季）",
+            "version": "v1.1.0",
+            "desc": "2× 鎏金北歐五合一核心介面：生活專精星座天賦樹（/starmap）、全域物品圖鑑與 AuraForging 即時配方反查（/codex）、領地經營升級（/claimup）、冒險家每日委託板（/commissions）與四季常駐 HUD（/season）。",
             "name": "bian-life-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/612776a7569166f25560c0888af51c528bbeeaee/mods/bian-life-client-1.0.0.jar",
-            "sha256": "4412782fab3123a8412d6663ddf0299a5de102dba2a9e2db725f94b977d34438"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/25e0218e26025850b9df296b38d5cbdbe0425081/mods/bian-life-client-1.0.0.jar",
+            "sha256": "de51c096799cad15a0ac640ac983457a28b6457e70e8b4d0eeeb8c8332573fdc"
         }
     ],
     "resourcePacks": [
