@@ -119,11 +119,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸天象與星隕模組 (BianSkyEvents)",
-            "version": "v2.3.0",
-            "desc": "極光深海風格天象 HUD（實體天象物品圖示、動態掃光倒數條、星隕方向距離導航與 4.2 秒天象降臨電影級橫幅）與天象星圖觀測站介面（需伺服端 BianSkyEvents）。",
+            "version": "v2.4.0",
+            "desc": "極簡深海玻璃天象星圖觀測站（自適應縮放、實物圖示與三張寬敞天象卡片）＋極光天象 HUD 與 4.2 秒降臨橫幅（需伺服端 BianSkyEvents）。",
             "name": "bian-sky-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/f18f6f12892c73ddfd84ee8ab52dec4ea4951bdf/mods/bian-sky-client-1.0.0.jar",
-            "sha256": "fceef1aa2e5b6e6d35156d91358e758000424dc780bcb9b2b32a346274669358"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/2f4aa5071a5a557b05d60eab617f64c17f3b293a/mods/bian-sky-client-1.0.0.jar",
+            "sha256": "5064f916236588505d4a5addbab0604437d3a8312a1e279296f6a329ae460ffc"
         },
         {
             "id": "bian_wildcraft_client",
@@ -131,11 +131,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸草藥煉金與營火烹飪模組 (BianWildcraft)",
-            "version": "v2.4.0",
-            "desc": "極光深海全新重製煉金提煉台、營火火候 QTE 料理台、圖鑑介面，並升級頂部實物圖示草藥準心卡與快捷列上方營火休憩光環膠囊（零介面重疊），首次料理／提煉自動解鎖「彼岸收藏品」永久屬性（需伺服端 BianWildcraft）。",
+            "version": "v2.5.0",
+            "desc": "極簡 Master-Detail 重構版煉金提煉台、營火火候 QTE 料理台與美食圖鑑（頂部統一底線分頁、左清單右 2× 實物詳情台、逐行材料數量清單與自適應縮放，徹底零重疊零破圖）（需伺服端 BianWildcraft）。",
             "name": "bian-wildcraft-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/50db997dc9dfe4f07d1357fd1139a0d7eb5a8585/mods/bian-wildcraft-client-1.0.0.jar",
-            "sha256": "5e63d91adde82a0a35a8e1da8e91f309605a72bfc64f1fb46419649aabf42c8e"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/2f4aa5071a5a557b05d60eab617f64c17f3b293a/mods/bian-wildcraft-client-1.0.0.jar",
+            "sha256": "258bbb30b9ba348baab5b2d426ccfe42fbb027dd3b4e282d90ed3301b502ac54"
         },
         {
             "id": "bian_worldboss_client",
@@ -143,11 +143,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸生存界世界王模組 (BianWorldBoss)",
-            "version": "v1.3.0",
-            "desc": "生存界世界王召喚祭壇原生極光互動面板（三系能量實物圖示、可切換輪替三王預覽、一鍵全奉獻與祭壇導航 HUD）、首領降臨與階段轉換電影級橫幅、3D 巨型魔法陣與三階段世界王血條（需伺服端 BianWorldBoss）。",
+            "version": "v1.4.0",
+            "desc": "極簡降噪版世界王召喚祭壇面板（自適應縮放、2× 首領實物展示與三王預覽、三系能量進度條、一鍵全奉獻與首領降臨電影級橫幅，零文字溢框）（需伺服端 BianWorldBoss）。",
             "name": "bian-worldboss-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/50db997dc9dfe4f07d1357fd1139a0d7eb5a8585/mods/bian-worldboss-client-1.0.0.jar",
-            "sha256": "936afb4e3dbc8a3aa287b1932c92071156ace5c28044f31b6b33a8607594bf44"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/2f4aa5071a5a557b05d60eab617f64c17f3b293a/mods/bian-worldboss-client-1.0.0.jar",
+            "sha256": "5210b1d9d9625e14994d7ef55d47b0076fbd77c57b811a063a0bcc7c429dbba1"
         },
         {
             "id": "bian_timber_client",
@@ -167,11 +167,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸野外遺跡與符文開鎖模組 (BianRuins)",
-            "version": "v2.3.0",
-            "desc": "生存界 3D 發光符文寶箱與古代石碑、升級版北歐星盤極光鎖環 QTE（外圈動態符文星座＋鎖定青光震波特效），以及遺跡雷達羅盤介面（/bruin find）與頂部即時導航 HUD（需伺服端 BianRuins）。",
+            "version": "v2.4.0",
+            "desc": "極簡深海玻璃遺跡雷達羅盤（自適應縮放、開放聲納圓盤與 5 座遺跡導航清單）、星盤符文轉盤 QTE 與 3D 發光古遺跡（需伺服端 BianRuins）。",
             "name": "bian-ruins-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/50db997dc9dfe4f07d1357fd1139a0d7eb5a8585/mods/bian-ruins-client-1.0.0.jar",
-            "sha256": "0fd79c5b0f2acde2354b280b313983cfe0ec6cd01e9a447eb99682b889ea5893"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/2f4aa5071a5a557b05d60eab617f64c17f3b293a/mods/bian-ruins-client-1.0.0.jar",
+            "sha256": "482699bf0a2d703ecd38c23dfc00096b532913e3797e6572e953e34278bb91e4"
         },
         {
             "id": "punchy",
