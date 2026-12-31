@@ -131,11 +131,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸草藥煉金與營火烹飪模組 (BianWildcraft)",
-            "version": "v2.2.0",
-            "desc": "6 種群系 3D 發光草藥、極光深海美食家與煉金師圖鑑介面（/bwc codex，永久加血里程碑）、雙欄 6 道副本合劑提煉台與營火火候 QTE 料理客戶端（需伺服端 BianWildcraft）。",
+            "version": "v2.3.0",
+            "desc": "極光深海全新重製煉金提煉台、營火火候 QTE 料理台與圖鑑介面：實物物品圖示、精確背包材料持有數（綠／紅顯示）、首次料理／提煉自動解鎖「彼岸收藏品」永久屬性與美食／煉金套組加成，並可一鍵直開 /col（需伺服端 BianWildcraft）。",
             "name": "bian-wildcraft-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/51b459a45dc17291d22627952b55a7804d8f0c65/mods/bian-wildcraft-client-1.0.0.jar",
-            "sha256": "54b0b02109fc1a75f56c4980160bed20c1eed24bdd9080b93b5302c879e7d917"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/74f90d96710bac9e2434f4b4b4c265666ff26e68/mods/bian-wildcraft-client-1.0.0.jar",
+            "sha256": "cfa85b01ed35dcc30f0c32e6e7e84daaabaa83aa2a67b3ae397e8976ac44f6a8"
         },
         {
             "id": "bian_worldboss_client",
