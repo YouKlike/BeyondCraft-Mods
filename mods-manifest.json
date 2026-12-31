@@ -208,6 +208,18 @@
             "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/jf3O5VUC/entity_model_features-3.3.17-1.21.11-fabric.jar",
             "sha256": "cce28fec0f249f5df440a0d7ef22afa5cffebcf5cd985e0083a087df8fced8d7",
             "version": "3.3.17-fabric-1.21.11"
+        },
+        {
+            "id": "bian_life_client",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "彼岸核心生活（領地升級・四季・每日委託）",
+            "version": "v1.0.0",
+            "desc": "2× 鎏金北歐三合一生活系統：領地經營升級面板（農作加速與庇護光環）、四季權威常駐角標 HUD 與總覽、冒險家每日委託板（本人真實產出防刷）。需伺服端 BianRealmLife。",
+            "name": "bian-life-client-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/612776a7569166f25560c0888af51c528bbeeaee/mods/bian-life-client-1.0.0.jar",
+            "sha256": "4412782fab3123a8412d6663ddf0299a5de102dba2a9e2db725f94b977d34438"
         }
     ],
     "resourcePacks": [
