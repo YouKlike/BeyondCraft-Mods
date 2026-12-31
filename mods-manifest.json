@@ -106,12 +106,12 @@
             "required": true,
             "category": "required",
             "catLabel": "必要",
-            "displayName": "彼岸特殊礦物系統模組 (BianOres)",
-            "version": "v1.0.0",
-            "desc": "彼岸世界特殊礦物客戶端：零實體 3D 自發光晶簇礦脈、多階段剝落外觀、北歐磨砂準心資訊 HUD、弱點暴擊光環與蹲下右鍵礦脈共鳴掃描（需伺服端 BianOres）。",
+            "displayName": "彼岸特殊礦物模組 (BianOres)",
+            "version": "v2.0.0",
+            "desc": "生存界 3D 發光特殊礦脈、弱點暴擊環、弱點連擊 FEVER 連鎖震裂能量條 HUD 與共鳴雷達（需伺服端 BianOres）。",
             "name": "bian-ores-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/b2a440aa99563f74d4e442faf1442e2c2a848ec6/mods/bian-ores-client-1.0.0.jar",
-            "sha256": "dd668ea1d7e98d4a460c882659e8ea9254a575a1732d5f7f97d541c1d108a3ca"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/1e8e9ba9ae0d77fa15a6a181a3248b2839a00810/mods/bian-ores-client-1.0.0.jar",
+            "sha256": "791d7618aebd59d80d1766dc5ab2630e7a64a5e167ef20530628ba382ad4beaf"
         },
         {
             "id": "bian_sky_client",
@@ -131,11 +131,23 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸草藥煉金與營火烹飪模組 (BianWildcraft)",
-            "version": "v1.0.0",
-            "desc": "生存界時段／群系 3D 發光草藥（月露花、炎息草、霜語菇）、煉金師副本合劑提煉台與野外營火火候 QTE 料理介面（需伺服端 BianWildcraft）。",
+            "version": "v2.0.0",
+            "desc": "6 種群系 3D 發光草藥、雙欄 6 道副本合劑提煉台、雙欄 6 道野外營火火候 QTE 料理與共享大鍋客戶端（需伺服端 BianWildcraft）。",
             "name": "bian-wildcraft-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/cd47f699f87db8f84eb93466ae5c0ac3f4968f75/mods/bian-wildcraft-client-1.0.0.jar",
-            "sha256": "ed8cc38445fa094207a9c3bb01829d89dd09b882918392e46cee6d82287c9079"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/1e8e9ba9ae0d77fa15a6a181a3248b2839a00810/mods/bian-wildcraft-client-1.0.0.jar",
+            "sha256": "ac3073c894a759dd1ab8ac882b4788519d3a2eb601782034b96476aa9a84d881"
+        },
+        {
+            "id": "bian_worldboss_client",
+            "required": true,
+            "category": "required",
+            "catLabel": "必要",
+            "displayName": "彼岸生存界世界王模組 (BianWorldBoss)",
+            "version": "v1.0.0",
+            "desc": "生存界世界王召喚祭壇 3D 巨型北歐魔法陣與充能光柱、三階段雕金世界王血條、技能預警橫幅與即時傷害榜 HUD（需伺服端 BianWorldBoss）。",
+            "name": "bian-worldboss-client-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/1e8e9ba9ae0d77fa15a6a181a3248b2839a00810/mods/bian-worldboss-client-1.0.0.jar",
+            "sha256": "faf06400c25f23378c97915d804bb998d9a78658c8632454a89ad34db2f0855c"
         },
         {
             "id": "bian_timber_client",
@@ -143,11 +155,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸靈木與古樹伐木模組 (BianTimber)",
-            "version": "v1.0.0",
-            "desc": "生存界星紋古樹、炎心古木、寒霜古杉發光符文樹皮、弱點砍痕瞄準圈與零實體整棵樹傾倒／落葉動畫（需伺服端 BianTimber）。",
+            "version": "v2.0.0",
+            "desc": "生存界 2x2 巨型星紋／炎心／寒霜靈木古樹發光符文樹皮、弱點砍痕、靈風 FEVER 連擊條與零實體整樹傾倒動畫（需伺服端 BianTimber）。",
             "name": "bian-timber-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/cd47f699f87db8f84eb93466ae5c0ac3f4968f75/mods/bian-timber-client-1.0.0.jar",
-            "sha256": "0b208af3924056f09ef48fe545576e82e879635112a3159776a8cb63792cb015"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/1e8e9ba9ae0d77fa15a6a181a3248b2839a00810/mods/bian-timber-client-1.0.0.jar",
+            "sha256": "02103186d1d4fa19e66954964f350dce6613439b51da044d145d0d7c36f99439"
         },
         {
             "id": "bian_ruins_client",
