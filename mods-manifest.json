@@ -107,11 +107,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸特殊礦物模組 (BianOres)",
-            "version": "v2.0.0",
+            "version": "v2.1.0",
             "desc": "生存界 3D 發光特殊礦脈、弱點暴擊環、弱點連擊 FEVER 連鎖震裂能量條 HUD 與共鳴雷達（需伺服端 BianOres）。",
             "name": "bian-ores-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/1e8e9ba9ae0d77fa15a6a181a3248b2839a00810/mods/bian-ores-client-1.0.0.jar",
-            "sha256": "791d7618aebd59d80d1766dc5ab2630e7a64a5e167ef20530628ba382ad4beaf"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/6558539ce3fab28b61d2a350b86cb696b9c7cac9/mods/bian-ores-client-1.0.0.jar",
+            "sha256": "66e03fdd579f5636b34ce60c2a738d9c2556d0c204d5c835d9e59e1eeb282be8"
         },
         {
             "id": "bian_sky_client",
@@ -119,11 +119,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸天象與星隕模組 (BianSkyEvents)",
-            "version": "v1.0.0",
+            "version": "v2.1.0",
             "desc": "生存界天象事件與星隕墜落客戶端：高空三層流動北歐極光、3D 紫金流星墜落拖尾與衝擊波、遠距星穹光柱、血月視覺與方向距離倒數 HUD（需伺服端 BianSkyEvents）。",
             "name": "bian-sky-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/edf39af1f7ffe315433eef764f1c668110c1c0c2/mods/bian-sky-client-1.0.0.jar",
-            "sha256": "410021f821748f2acd58c88073c97d4f7db9f6e20f44663090bcd752bf24c491"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/6558539ce3fab28b61d2a350b86cb696b9c7cac9/mods/bian-sky-client-1.0.0.jar",
+            "sha256": "0168ac30ac896ebc87b46a678313dbb37441ad4247a57bb5199321e06633c619"
         },
         {
             "id": "bian_wildcraft_client",
@@ -131,11 +131,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸草藥煉金與營火烹飪模組 (BianWildcraft)",
-            "version": "v2.0.0",
+            "version": "v2.1.0",
             "desc": "6 種群系 3D 發光草藥、雙欄 6 道副本合劑提煉台、雙欄 6 道野外營火火候 QTE 料理與共享大鍋客戶端（需伺服端 BianWildcraft）。",
             "name": "bian-wildcraft-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/1e8e9ba9ae0d77fa15a6a181a3248b2839a00810/mods/bian-wildcraft-client-1.0.0.jar",
-            "sha256": "ac3073c894a759dd1ab8ac882b4788519d3a2eb601782034b96476aa9a84d881"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/6558539ce3fab28b61d2a350b86cb696b9c7cac9/mods/bian-wildcraft-client-1.0.0.jar",
+            "sha256": "8f2a8f6be2d7c94cd3d4066a18ae875022e34c815266c349531f5be102459e95"
         },
         {
             "id": "bian_worldboss_client",
@@ -143,11 +143,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸生存界世界王模組 (BianWorldBoss)",
-            "version": "v1.0.0",
+            "version": "v1.1.0",
             "desc": "生存界世界王召喚祭壇 3D 巨型北歐魔法陣與充能光柱、三階段雕金世界王血條、技能預警橫幅與即時傷害榜 HUD（需伺服端 BianWorldBoss）。",
             "name": "bian-worldboss-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/1e8e9ba9ae0d77fa15a6a181a3248b2839a00810/mods/bian-worldboss-client-1.0.0.jar",
-            "sha256": "faf06400c25f23378c97915d804bb998d9a78658c8632454a89ad34db2f0855c"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/6558539ce3fab28b61d2a350b86cb696b9c7cac9/mods/bian-worldboss-client-1.0.0.jar",
+            "sha256": "bf1e33d688c0038b1d8893519c0cbcfcb3544d7a7b74fe20a3d614d1ec6e72bc"
         },
         {
             "id": "bian_timber_client",
@@ -155,11 +155,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸靈木與古樹伐木模組 (BianTimber)",
-            "version": "v2.0.0",
+            "version": "v2.1.0",
             "desc": "生存界 2x2 巨型星紋／炎心／寒霜靈木古樹發光符文樹皮、弱點砍痕、靈風 FEVER 連擊條與零實體整樹傾倒動畫（需伺服端 BianTimber）。",
             "name": "bian-timber-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/1e8e9ba9ae0d77fa15a6a181a3248b2839a00810/mods/bian-timber-client-1.0.0.jar",
-            "sha256": "02103186d1d4fa19e66954964f350dce6613439b51da044d145d0d7c36f99439"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/6558539ce3fab28b61d2a350b86cb696b9c7cac9/mods/bian-timber-client-1.0.0.jar",
+            "sha256": "47cf1fc854f8141284271f33572259122079776ec063a249314674551a3e7087"
         },
         {
             "id": "bian_ruins_client",
@@ -167,11 +167,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸野外遺跡與符文開鎖模組 (BianRuins)",
-            "version": "v1.0.0",
+            "version": "v2.1.0",
             "desc": "生存界洞穴、雪山、海底 3D 發光符文寶箱與古代石碑視覺，以及北歐同心符文轉盤開鎖 QTE 介面（需伺服端 BianRuins）。",
             "name": "bian-ruins-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/cd47f699f87db8f84eb93466ae5c0ac3f4968f75/mods/bian-ruins-client-1.0.0.jar",
-            "sha256": "75eea18e93b7e420dc47f8c1d7ef7b81e50a72376023c063d7cf38f6eb5d6684"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/6558539ce3fab28b61d2a350b86cb696b9c7cac9/mods/bian-ruins-client-1.0.0.jar",
+            "sha256": "4fb5be8babe4efb9336e70022d1c89597c3369024c3c14198170d281177d83af"
         },
         {
             "id": "punchy",
