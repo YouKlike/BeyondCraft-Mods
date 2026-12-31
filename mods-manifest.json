@@ -107,11 +107,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸特殊礦物模組 (BianOres)",
-            "version": "v2.1.0",
-            "desc": "生存界 3D 發光特殊礦脈、弱點暴擊環、弱點連擊 FEVER 連鎖震裂能量條 HUD 與共鳴雷達（需伺服端 BianOres）。",
+            "version": "v2.2.0",
+            "desc": "極光玻璃風格準心礦物卡片（實物礦石圖示、進度條掃光、弱點暴擊浮動提示與 FEVER 連擊能量條）、3D 發光特殊礦脈與共鳴雷達（需伺服端 BianOres）。",
             "name": "bian-ores-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/6558539ce3fab28b61d2a350b86cb696b9c7cac9/mods/bian-ores-client-1.0.0.jar",
-            "sha256": "66e03fdd579f5636b34ce60c2a738d9c2556d0c204d5c835d9e59e1eeb282be8"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/50db997dc9dfe4f07d1357fd1139a0d7eb5a8585/mods/bian-ores-client-1.0.0.jar",
+            "sha256": "8677e1e07b66889af892e10ee7ff3885d6128df3ea7bdf04cc0e860f63a32536"
         },
         {
             "id": "bian_sky_client",
@@ -131,11 +131,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸草藥煉金與營火烹飪模組 (BianWildcraft)",
-            "version": "v2.3.0",
-            "desc": "極光深海全新重製煉金提煉台、營火火候 QTE 料理台與圖鑑介面：實物物品圖示、精確背包材料持有數（綠／紅顯示）、首次料理／提煉自動解鎖「彼岸收藏品」永久屬性與美食／煉金套組加成，並可一鍵直開 /col（需伺服端 BianWildcraft）。",
+            "version": "v2.4.0",
+            "desc": "極光深海全新重製煉金提煉台、營火火候 QTE 料理台、圖鑑介面，並升級頂部實物圖示草藥準心卡與快捷列上方營火休憩光環膠囊（零介面重疊），首次料理／提煉自動解鎖「彼岸收藏品」永久屬性（需伺服端 BianWildcraft）。",
             "name": "bian-wildcraft-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/74f90d96710bac9e2434f4b4b4c265666ff26e68/mods/bian-wildcraft-client-1.0.0.jar",
-            "sha256": "cfa85b01ed35dcc30f0c32e6e7e84daaabaa83aa2a67b3ae397e8976ac44f6a8"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/50db997dc9dfe4f07d1357fd1139a0d7eb5a8585/mods/bian-wildcraft-client-1.0.0.jar",
+            "sha256": "5e63d91adde82a0a35a8e1da8e91f309605a72bfc64f1fb46419649aabf42c8e"
         },
         {
             "id": "bian_worldboss_client",
@@ -143,11 +143,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸生存界世界王模組 (BianWorldBoss)",
-            "version": "v1.2.0",
-            "desc": "生存界世界王召喚祭壇原生極光互動面板（右鍵祭壇或 /bwb 查看三系能量、一鍵全奉獻背包貢品與祭壇方向導航 HUD）、3D 巨型魔法陣與三階段世界王血條（需伺服端 BianWorldBoss）。",
+            "version": "v1.3.0",
+            "desc": "生存界世界王召喚祭壇原生極光互動面板（三系能量實物圖示、可切換輪替三王預覽、一鍵全奉獻與祭壇導航 HUD）、首領降臨與階段轉換電影級橫幅、3D 巨型魔法陣與三階段世界王血條（需伺服端 BianWorldBoss）。",
             "name": "bian-worldboss-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/51b459a45dc17291d22627952b55a7804d8f0c65/mods/bian-worldboss-client-1.0.0.jar",
-            "sha256": "8f3adf9cc1c541edb59a370b9cf12a845d2eb72698c6f7cee29fad189dcfd86f"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/50db997dc9dfe4f07d1357fd1139a0d7eb5a8585/mods/bian-worldboss-client-1.0.0.jar",
+            "sha256": "936afb4e3dbc8a3aa287b1932c92071156ace5c28044f31b6b33a8607594bf44"
         },
         {
             "id": "bian_timber_client",
@@ -155,11 +155,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸靈木與古樹伐木模組 (BianTimber)",
-            "version": "v2.1.0",
-            "desc": "生存界 2x2 巨型星紋／炎心／寒霜靈木古樹發光符文樹皮、弱點砍痕、靈風 FEVER 連擊條與零實體整樹傾倒動畫（需伺服端 BianTimber）。",
+            "version": "v2.2.0",
+            "desc": "頂部極光玻璃靈木目標卡（不遮擋弱點砍痕、實物原木圖示與動態血條掃光）、2x2 巨型古樹發光符文樹皮、靈風 FEVER 連擊條與零實體整樹傾倒動畫（需伺服端 BianTimber）。",
             "name": "bian-timber-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/6558539ce3fab28b61d2a350b86cb696b9c7cac9/mods/bian-timber-client-1.0.0.jar",
-            "sha256": "47cf1fc854f8141284271f33572259122079776ec063a249314674551a3e7087"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/50db997dc9dfe4f07d1357fd1139a0d7eb5a8585/mods/bian-timber-client-1.0.0.jar",
+            "sha256": "17b607ed5cba95be58a989be9a7d03996c3b89d447bc5cffd65b4c300013cc62"
         },
         {
             "id": "bian_ruins_client",
@@ -167,11 +167,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸野外遺跡與符文開鎖模組 (BianRuins)",
-            "version": "v2.2.0",
-            "desc": "生存界 3D 發光符文寶箱與古代石碑、北歐符文轉盤開鎖 QTE，以及極光深海遺跡雷達羅盤介面（/bruin find）與頂部即時方向距離導航 HUD（需伺服端 BianRuins）。",
+            "version": "v2.3.0",
+            "desc": "生存界 3D 發光符文寶箱與古代石碑、升級版北歐星盤極光鎖環 QTE（外圈動態符文星座＋鎖定青光震波特效），以及遺跡雷達羅盤介面（/bruin find）與頂部即時導航 HUD（需伺服端 BianRuins）。",
             "name": "bian-ruins-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/51b459a45dc17291d22627952b55a7804d8f0c65/mods/bian-ruins-client-1.0.0.jar",
-            "sha256": "14352b0008a6c2afb11c3ea16cecb075df5b6282c3ff7a58a95ee609fd9d0d56"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/50db997dc9dfe4f07d1357fd1139a0d7eb5a8585/mods/bian-ruins-client-1.0.0.jar",
+            "sha256": "0fd79c5b0f2acde2354b280b313983cfe0ec6cd01e9a447eb99682b889ea5893"
         },
         {
             "id": "punchy",
