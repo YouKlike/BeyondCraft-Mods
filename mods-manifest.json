@@ -214,12 +214,12 @@
             "required": true,
             "category": "required",
             "catLabel": "必要",
-            "displayName": "彼岸核心生活（星圖・圖鑑配方・領地・委託・四季）",
-            "version": "v1.1.0",
-            "desc": "2× 鎏金北歐五合一核心介面：生活專精星座天賦樹（/starmap）、全域物品圖鑑與 AuraForging 即時配方反查（/codex）、領地經營升級（/claimup）、冒險家每日委託板（/commissions）與四季常駐 HUD（/season）。",
+            "displayName": "彼岸核心生活（3D 領地守護水晶・星圖・圖鑑・委託・四季）",
+            "version": "v1.2.0",
+            "desc": "2× 鎏金北歐五合一＋實體 3D 領地守護水晶（Lv.1~5 浮空稜晶／多環星陣／極光柱＋自動防禦雷射光束攔截入侵敵怪）、專精星座天賦樹、全域圖鑑配方反查、每日委託板與四季常駐 HUD。",
             "name": "bian-life-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/25e0218e26025850b9df296b38d5cbdbe0425081/mods/bian-life-client-1.0.0.jar",
-            "sha256": "de51c096799cad15a0ac640ac983457a28b6457e70e8b4d0eeeb8c8332573fdc"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/1991c196e6f0ad30e0aec5a0fdc3ea739b2be4f2/mods/bian-life-client-1.0.0.jar",
+            "sha256": "8e121cc400aada93f12b11cdf12f7f7e981a027d3561553a5b1819ba20afb7d4"
         }
     ],
     "resourcePacks": [
