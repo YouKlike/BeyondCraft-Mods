@@ -167,11 +167,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸野外遺跡與符文開鎖模組 (BianRuins)",
-            "version": "v3.0.0",
-            "desc": "高解析 2× 鎏金極光貼圖全面重製：512×512 抗鋸齒北歐星盤聲納圓盤＋60FPS 平滑旋轉極光光扇＋柔光菱形信標、512×512 聖殿符文開鎖轉盤貼圖與立體鍛金按鈕（需伺服端 BianRuins）。",
+            "version": "v3.1.0",
+            "desc": "2× 鎏金北歐遺跡雷達＋符文轉盤開鎖 QTE，全新加入【深層貪婪賭局】：破譯第 1 層後可選擇見好就收或深入第 2/3 層翻倍 ×2/×3 秘寶（失誤全沒收）！",
             "name": "bian-ruins-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/8d905fd0cfcafe6df0af682bd3fa4442ab61f002/mods/bian-ruins-client-1.0.0.jar",
-            "sha256": "21dd3175bb130cbb58773de03e584ea3179ef6f55a4e6a284368d0d6cf337ba7"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/6f2c3710c4fd304ae07e1b68628a46c1d126511d/mods/bian-ruins-client-1.0.0.jar",
+            "sha256": "89701bee8f30865eae1012d47ec0867f28453327b1dd31bb847af2cc7e1e790d"
         },
         {
             "id": "punchy",
@@ -215,11 +215,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸核心生活（3D 領地守護水晶・星圖・圖鑑・委託・四季）",
-            "version": "v1.2.0",
-            "desc": "2× 鎏金北歐五合一＋實體 3D 領地守護水晶（Lv.1~5 浮空稜晶／多環星陣／極光柱＋自動防禦雷射光束攔截入侵敵怪）、專精星座天賦樹、全域圖鑑配方反查、每日委託板與四季常駐 HUD。",
+            "version": "v1.3.0",
+            "desc": "2× 鎏金北歐五合一：實體 3D 領地守護水晶與自動防禦雷射、星圖主動生活神技（地脈震裂／世界樹旋風／豐饒花潮）、四季櫻花飄雪氛圍與 3D 金色魚群漩渦、全域圖鑑反查與每日委託板。",
             "name": "bian-life-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/1991c196e6f0ad30e0aec5a0fdc3ea739b2be4f2/mods/bian-life-client-1.0.0.jar",
-            "sha256": "8e121cc400aada93f12b11cdf12f7f7e981a027d3561553a5b1819ba20afb7d4"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/6f2c3710c4fd304ae07e1b68628a46c1d126511d/mods/bian-life-client-1.0.0.jar",
+            "sha256": "923fcdea2cc11fc98230640a4a9b07db5529c9ce658f181fae3d6efc2d05b65b"
         }
     ],
     "resourcePacks": [
