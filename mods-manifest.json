@@ -215,11 +215,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸核心生活（3D 領地守護水晶・星圖・圖鑑・委託・四季）",
-            "version": "v1.3.0",
-            "desc": "2× 鎏金北歐五合一：實體 3D 領地守護水晶與自動防禦雷射、星圖主動生活神技（地脈震裂／世界樹旋風／豐饒花潮）、四季櫻花飄雪氛圍與 3D 金色魚群漩渦、全域圖鑑反查與每日委託板。",
+            "version": "v1.4.0",
+            "desc": "2× 鎏金北歐五合一：實體 3D 領地守護水晶與自動防禦雷射、領地保衛試煉（贏得下一階 50% 半價）、Lv.2 自動收成磁吸箱、Lv.3～5 熔爐 1.5×～2.5× 加速與蓋房防摔、水晶一鍵回家與全服人氣家園 Top 4 串門按讚、星圖主動生活神技、四季氛圍與魚群漩渦、全域圖鑑反查與每日委託板。",
             "name": "bian-life-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/6f2c3710c4fd304ae07e1b68628a46c1d126511d/mods/bian-life-client-1.0.0.jar",
-            "sha256": "923fcdea2cc11fc98230640a4a9b07db5529c9ce658f181fae3d6efc2d05b65b"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/fa71776a3e73224d844cb8cb1d6d59cc028962f1/mods/bian-life-client-1.0.0.jar",
+            "sha256": "718547c7c31edbb8796bc71d457a95476d428a5c51047e2efa3d529b55314012"
         }
     ],
     "resourcePacks": [
