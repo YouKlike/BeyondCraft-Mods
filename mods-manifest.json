@@ -215,11 +215,11 @@
             "category": "required",
             "catLabel": "必要",
             "displayName": "彼岸核心生活（3D 領地守護水晶・星圖・圖鑑・委託・四季）",
-            "version": "v1.8.0",
-            "desc": "2× 鎏金北歐全生態核心：領地 3D 守護水晶（全息銘牌、6 色換色、每日聚寶盆、出征祈福、保衛試煉半價、磁吸箱、熔爐加速、訪客留言板與 Lv.4+【公會共同神域據點】）、【每週公會聯賽＆神域爭霸】、【生存界突發奇遇（流浪符文商人 42 格追蹤光柱＋星隕寶藏哥布林方向羅盤）】、星圖主動神技、全域圖鑑反查、每日委託板與四季魚群漩渦。",
+            "version": "v1.9.0",
+            "desc": "2× 鎏金北歐全生態核心：全新【古代傳送石碑（3D 符文石柱、探索點亮與領地私人石碑）＋ 奇遇集結號角（30 秒確認制支援 HUD）】、領地 3D 守護水晶（全息銘牌、6 色換色、每日聚寶盆、出征祈福、保衛試煉半價、磁吸箱、熔爐加速、留言板與公會神域）、每週公會聯賽、流浪符文商人與寶藏哥布林、星圖神技、圖鑑反查、每日委託板與四季魚群漩渦。",
             "name": "bian-life-client-1.0.0.jar",
-            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/220513b9ea95e60edc0904aa6b11bddd492c8f59/mods/bian-life-client-1.0.0.jar",
-            "sha256": "be9da0c5e741db6e7d2a8b15364cf58600dfbeb829cc73f6b84b9039f8b765c1"
+            "url": "https://raw.githubusercontent.com/YouKlike/BeyondCraft-Mods/d219283dbae610224b6984dfe5df6a5bad73d1d4/mods/bian-life-client-1.0.0.jar",
+            "sha256": "eb542aa8b3f5bb0e7ea6d6f8e5098a9693fb2d92ad053dde81d88dd962c5d0de"
         }
     ],
     "resourcePacks": [
